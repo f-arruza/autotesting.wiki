@@ -1,4 +1,9 @@
-# **Aplicaciones seleccionadas:**
+# **Nuestro equipo**
+* Julián Picón (ja.picon@uniandes.edu.co)
+* Fabián Triana (wf.triana@uniandes.edu.co)
+* Fernando Arruza (f.arruza@uniandes.edu.co)
+
+# **Aplicaciones seleccionadas**
 ### Móviles:
 * Omni-Notes ([repositorio](https://github.com/federicoiosue/Omni-Notes)).
 * Glucosio ([repositorio](https://github.com/Glucosio/glucosio-android)).
