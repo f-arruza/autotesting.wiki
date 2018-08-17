@@ -9,9 +9,9 @@
 * Glucosio ([repositorio](https://github.com/Glucosio/glucosio-android)).
 
 ### Web:
-* TellForm ([repositorio](https://github.com/tellform/tellform)).
+* LimeSurvey ([repositorio](https://github.com/LimeSurvey/LimeSurvey)).
 
 ## **Pruebas exploratorias**
 * [Omni-Notes](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Omni-Notes)
 * [Glucosio](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Glucosio)
-* [TellForm](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-TellForm)
+* [LimeSurvey](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-LimeSurvey)
