@@ -11,3 +11,13 @@
 1. Determinación de funcionalidades a probar.
 1. Diseñar primer acercamiento de la arquitectura de la herramienta de automatización.
 1. Diseñar primera versión de la estrategia de pruebas
+
+## Estrategia de pruebas y pruebas exploratorias
+
+* [Omni-Notes](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Omni-Notes)
+* [Glucosio](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Glucosio)
+* [LimeSurvey](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-LimeSurvey)
+
+## Arquitectura inicial de la herramienta
+
+[Arquitectura herramienta](https://github.com/f-arruza/autotesting/wiki/Arquitectura-AutoTesting)
