@@ -4,29 +4,34 @@
 * URL Repo: https://github.com/federicoiosue/Omni-Notes
 * Página oficial: https://omninotes.app/
 
-## Descripción de Omni Notes:
+> Descripción de Omni Notes:
+
 Omni-Notes es una aplicación movil open-source con la cual se pueden administrar notas de una forma bastante simple, pero con funcionalidades útiles e inteligentes. Su diseño de interfaz es similar y se guía también de la aplicación de google para notas Google Keep.
 
-## Diagrama de Arquitectura:
+> Diagrama de Arquitectura:
 
 
-## Objetivos del proceso de pruebas. 
+> Objetivos del proceso de pruebas. 
+
 El objetivo que se tiene es el de aplicar métodos para validar y verificar las características funcionales de la aplicación y detectar los posibles fallos existentes.
 Funcionalidades a probar
-## Las siguientes funcionalidades son las contempladas a probar, debido al impacto y la importancia de estas:
+
+> Las siguientes funcionalidades son las contempladas a probar, debido al impacto y la importancia de estas:
+
 1. Módulo base: Agregar, modificar, archivar y eliminar notas.
 2. Compartir, fusionar y buscar notas.
 3. Gestionar por tipos: Etiquetas, notas, recordatorios.
 4. Adjuntar prácticamente todo tipo de archivos (imagen, audio, etc).
 5. Elaborar listas de tareas.
 
-## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
+> Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
+
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 * Manual: En la fase exploratoria
 * Funcional: Probando las funcionalidades seleccionados.
 * Automática: Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
 
-## Screenshots pruebas exploratorias:
+> Screenshots pruebas exploratorias:
 
-https://drive.google.com/drive/folders/10DSwz2uPPK6X2p0_sevOiydoMG3KTJ-v?usp=sharing
+[Imagenes app Omninotes](https://github.com/f-arruza/autotesting/tree/master/images/omninotes)
 
