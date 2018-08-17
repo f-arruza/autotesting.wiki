@@ -6,3 +6,4 @@
              * [[Móvil] Glucosio](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Glucosio)
              * [[Web] LimeSurvey](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-LimeSurvey)
           * [Arquitectura herramienta](https://github.com/f-arruza/autotesting/wiki/Arquitectura-AutoTesting)
+      * Iteración 2 (End-2-End Testing)
