@@ -10,6 +10,7 @@ Omni-Notes es una aplicación movil open-source con la cual se pueden administra
 
 > Diagrama de Arquitectura:
 
+![](https://github.com/f-arruza/autotesting/blob/master/images/omninotes/1Arqui.png)
 
 > Objetivos del proceso de pruebas. 
 
