@@ -34,5 +34,5 @@ Funcionalidades a probar
 
 > Screenshots pruebas exploratorias:
 
-[Imagenes app Omninotes](https://github.com/f-arruza/autotesting/tree/master/images/omninotes)
+[Imagenes app Omninotes](https://github.com/f-arruza/autotesting/tree/master/images/omninotes/pruebas%20exploratorias)
 
