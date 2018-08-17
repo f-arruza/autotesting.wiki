@@ -29,5 +29,9 @@ Actualmente, la diabetes afecta a más de 370 millones de personas en todo el mu
 10. Ir a página para Donar al proyecto.
 11. Enviar invitaciones a un amigo.
 
+**Diagrama de Arquitectura:**
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/arq_glucosio.jpeg?raw=true)
+
 
  
