@@ -30,10 +30,10 @@ El objetivo que se tiene es el de aplicar métodos para validar y verificar las 
 
 Las siguientes funcionalidades son las contempladas a probar, debido al impacto y la importancia de estas:
 
-1. Crear una encuesta
+1. Crear una encuesta [Imagen 1](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/2.png?raw=true)
 1. Listar encuestas
-1. Crear grupo de preguntas
-1. Crear preguntas
+1. Crear grupo de preguntas [Imagen 2](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/4.png?raw=true)
+1. Crear preguntas [Imagen 3](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/5.png?raw=true)
 1. Editar preguntas
 1. Previsualizar encuesta
 
@@ -47,19 +47,4 @@ Automática: Se ejecutarán procesos automatizados para validar las funcionalida
 
 > Screenshots pruebas exploratorias
 
- Menú principal
-![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/1.png?raw=true)
-
- Crear nueva encuesta
-![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/2.png?raw=true)
-
- Resumen de la encuesta
-![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/3.png?raw=true)
-
- Crear grupo de preguntas
-![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/4.png?raw=true)
-
- Crear preguntas
-![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/5.png?raw=true)
-
-
+![Ver pruebas exploratorias](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/)
