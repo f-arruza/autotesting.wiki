@@ -21,7 +21,7 @@ Funcionalidades a probar
 5. Elaborar listas de tareas.
 
 ## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
-* Unidad | Integración | **Sistema** | Aceptación
+~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 * Manual: En la fase exploratoria
 * Funcional: Probando las funcionalidades seleccionados.
 * Automática: Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
