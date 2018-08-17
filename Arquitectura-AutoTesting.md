@@ -1,2 +1,2 @@
-![Screenshot](./images/auto_testing_tool/Diagramas de Arq-Test automation tool.jpg)
+![Screenshot](./images/auto_testing_tool/Arq_Test_automation_tool.jpg)
 
