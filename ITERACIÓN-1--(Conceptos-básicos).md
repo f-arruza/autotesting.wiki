@@ -1,3 +1,8 @@
+## Información de la iteración
+
+* Rango de fecha: Agosto 13 al 19
+* Tema: Conceptos básicos
+ 
 ## Objetivos
 
 1. Analizar y realizar documentación de las aplicaciones seleccionadas.
