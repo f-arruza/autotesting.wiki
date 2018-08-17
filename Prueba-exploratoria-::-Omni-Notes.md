@@ -10,9 +10,6 @@ Omni-Notes es una aplicación movil open-source con la cual se pueden administra
 ## Diagrama de Arquitectura:
 
 
-## Contexto de ejecución del proceso de pruebas
-
-
 ## Objetivos del proceso de pruebas. 
 El objetivo que se tiene es el de aplicar métodos para validar y verificar las características funcionales de la aplicación y detectar los posibles fallos existentes.
 Funcionalidades a probar
