@@ -12,6 +12,16 @@ Página oficial: https://limesurvey.org
 
 ![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Arq_LimeSurvey.jpg?raw=true)
 
+> Contexto de ejecución del proceso de pruebas
+
+| Concepto | Valor |
+| ----- | ---- |
+| Presupuesto de pruebas​ | n/a |
+| Tiempo disponible para pruebas​ | 12 hrs. |
+| Cobertura | Funcionalidades preseleccionadas a probar |
+| Funcional / No Funcional​ | Funcional |
+| Contexto de uso​ | Pruebas automatizadas |
+
 > Objetivos del proceso de pruebas
 
 El objetivo que se tiene es el de aplicar métodos para validar y verificar las características funcionales de la aplicación y detectar los posibles fallos existentes.
@@ -37,4 +47,4 @@ Automática: Se ejecutarán procesos automatizados para validar las funcionalida
 
 > Screenshots pruebas exploratorias
 
-![Ver pruebas exploratorias](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/)
+[Ver pruebas exploratorias](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/)
