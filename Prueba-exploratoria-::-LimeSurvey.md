@@ -35,7 +35,7 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 1. Crear grupo de preguntas [Imagen 2](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/4.png?raw=true)
 1. Crear preguntas [Imagen 3](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/5.png?raw=true)
 1. Editar preguntas
-1. Previsualizar encuesta
+1. Previsualizar encuesta [Imagen 4](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/3.png?raw=true)
 
 > Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
 
