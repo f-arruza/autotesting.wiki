@@ -47,5 +47,19 @@ Automática: Se ejecutarán procesos automatizados para validar las funcionalida
 
 > Screenshots pruebas exploratorias
 
+ Menú principal
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/1.png?raw=true)
+
+ Crear nueva encuesta
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/2.png?raw=true)
+
+ Resumen de la encuesta
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/3.png?raw=true)
+
+ Crear grupo de preguntas
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/4.png?raw=true)
+
+ Crear preguntas
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/5.png?raw=true)
 
 
