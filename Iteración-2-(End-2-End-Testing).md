@@ -1,7 +1,7 @@
 ## Información de la iteración
 
 * Rango de fecha: 
-* Tema: 
+* Tema: End 2 End Testing
 
 ## Bitácora
 
