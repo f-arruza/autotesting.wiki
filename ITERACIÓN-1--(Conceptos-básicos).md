@@ -2,6 +2,10 @@
 
 * Rango de fecha: Agosto 13 al 19
 * Tema: Conceptos básicos
+
+## Bitácora
+
+[Ver registro de decisiones tomadas](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora---Iteraci%C3%B3n-1/)
  
 ## Objetivos
 
