@@ -41,9 +41,9 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 
-Manual: En la fase exploratoria
-Funcional: Probando las funcionalidades seleccionados.
-Automática: Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
+* **Manual:** En la fase exploratoria
+* **Funcional:** Probando las funcionalidades seleccionados.
+* **Automática:** Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
 
 > Screenshots pruebas exploratorias
 
