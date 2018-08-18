@@ -1,5 +1,5 @@
   * [Home](https://github.com/f-arruza/autotesting/wiki)
-  * [Sprint 1](https://github.com/f-arruza/autotesting/wiki)
+  * Sprint 1
       * [Iteración 1 (Conceptos básicos)](https://github.com/f-arruza/autotesting/wiki/ITERACI%C3%93N-1--(Conceptos-b%C3%A1sicos))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora---Iteraci%C3%B3n-1)
           * Estrategia de pruebas y pruebas exploratorias
