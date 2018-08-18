@@ -3,6 +3,10 @@
 * Fabián Triana (wf.triana@uniandes.edu.co)
 * Fernando Arruza (f.arruza@uniandes.edu.co)
 
+# **Cronograma - Iteraciones por Sprint**
+
+[Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
+
 # **Aplicaciones seleccionadas**
 ### Móviles:
 * Omni-Notes ([repositorio](https://github.com/federicoiosue/Omni-Notes)).
