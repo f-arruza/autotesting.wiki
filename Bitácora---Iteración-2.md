@@ -1,7 +1,6 @@
 # Bitácora - Iteración 2
 
-Decisiones tomadas:
 
-| Fecha | Descripción de la decisión |
+| Fecha | Descripción de la actividad |
 | ----- | ---- |
-| ----- | ---- |
+| 18/08/2018 | Ajuste wiki-GitHub Iteración 1 según observaciones Tutor |
