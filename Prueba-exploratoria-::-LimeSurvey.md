@@ -16,7 +16,7 @@ Página oficial: https://limesurvey.org
 
 | Concepto | Valor |
 | ----- | ---- |
-| Presupuesto de pruebas​ | n/a |
+| Presupuesto de pruebas​ | 1 tester: $ 3.000.000 - Máquinas: $ 2.000.000 |
 | Tiempo disponible para pruebas​ | 12 hrs. |
 | Cobertura | Funcionalidades preseleccionadas a probar |
 | Funcional / No Funcional​ | Funcional |
