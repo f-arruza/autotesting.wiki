@@ -27,16 +27,16 @@ Tecnologías: PHP y MySQL.
 
 El objetivo que se tiene es el de aplicar métodos para validar y verificar las características funcionales de la aplicación y detectar los posibles fallos existentes.
 
-# Funcionalidades a probar:
+## Funcionalidades a probar:
 
 Las siguientes funcionalidades son las contempladas a probar, debido al impacto y la importancia de estas:
 
-1. Crear una encuesta [Imagen 1](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/2.png?raw=true)
-1. Listar encuestas
-1. Crear grupo de preguntas [Imagen 2](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/4.png?raw=true)
-1. Crear preguntas [Imagen 3](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/5.png?raw=true)
-1. Editar preguntas
-1. Previsualizar encuesta [Imagen 4](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/3.png?raw=true)
+1. Crear una encuesta, ver [imagen 1](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/2.png?raw=true).
+1. Listar encuestas.
+1. Crear grupo de preguntas, ver [imagen 2](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/4.png?raw=true).
+1. Crear preguntas, ver [imagen 3](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/5.png?raw=true).
+1. Editar preguntas.
+1. Previsualizar encuesta, ver [imagen 4](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/3.png?raw=true).
 
 ## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:
 
