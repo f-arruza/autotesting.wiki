@@ -1,0 +1,1 @@
+Arquitectura herramienta v1.2
