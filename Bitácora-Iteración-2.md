@@ -20,4 +20,6 @@
 | 23/08/2018 | Fernando Arruza | Actualizar la estrategia de pruebas arquitectura. |
 | 23/08/2018 | Fabian Triana | Pruebas Cypress sobre LimeSurvey en AWS. |
 | 24/08/2018 | Fabian Triana | Ejecución de Auditoria sobre LimeSurvey en AWS con la herramienta Google Lighthouse. |
+| 24/08/2018 | Fabian Triana | Elaboración de Contexto de pruebas |
+| 24/08/2018 | Fabian Triana | Documentación pruebas **E2E Testing** |
 | 24/08/2018 | Todos | Elaboración de video con la explicación de MS-1 y MS-2. |
