@@ -1,18 +1,19 @@
-# Prueba exploratoria :: LimeSurvey
-
-> Explicación general de la aplicación
+## Descripción:
 
 LimeSurvey (anteriormente PHPSurveyor) es una aplicación open source para la aplicación de encuestas en línea, escrita en PHP y que utiliza bases de datos MySQL, PostgreSQL o MSSQL.
 
-URL Repo: https://github.com/LimeSurvey/LimeSurvey
+**A quién va dirigida:** estudiantes, profesores, investigadores, encuestadores, público en general.
 
-Página oficial: https://limesurvey.org
+* URL Repo: https://github.com/LimeSurvey/LimeSurvey
+* Página oficial: https://limesurvey.org
 
-> Diagrama de Arquitectura
+## Diagrama de Arquitectura:
+
+Tecnologías: PHP y MySQL.
 
 ![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Arq_LimeSurvey.jpg?raw=true)
 
-> Contexto de ejecución del proceso de pruebas
+## Contexto de ejecución del proceso de pruebas:
 
 | Concepto | Valor |
 | ----- | ---- |
@@ -22,11 +23,11 @@ Página oficial: https://limesurvey.org
 | Funcional / No Funcional​ | Funcional |
 | Contexto de uso​ | Pruebas automatizadas |
 
-> Objetivos del proceso de pruebas
+## Objetivos del proceso de pruebas:
 
 El objetivo que se tiene es el de aplicar métodos para validar y verificar las características funcionales de la aplicación y detectar los posibles fallos existentes.
 
-> Funcionalidades a probar
+# Funcionalidades a probar:
 
 Las siguientes funcionalidades son las contempladas a probar, debido al impacto y la importancia de estas:
 
@@ -37,7 +38,7 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 1. Editar preguntas
 1. Previsualizar encuesta [Imagen 4](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/3.png?raw=true)
 
-> Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
+## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 
@@ -45,6 +46,6 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 * **Funcional:** Probando las funcionalidades seleccionados.
 * **Automática:** Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
 
-> Screenshots pruebas exploratorias
+## Screenshots pruebas exploratorias:
 
 [Ver pruebas exploratorias](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/pruebas_exploratorias/)
