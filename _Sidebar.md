@@ -10,3 +10,4 @@
           * [Arquitectura herramienta](https://github.com/f-arruza/autotesting/wiki/Arquitectura-AutoTesting)
       * [Iteración 2 (End-2-End Testing)](https://github.com/f-arruza/autotesting/wiki/Iteraci%C3%B3n-2-(End-2-End-Testing))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2)
+          * [LimeSurvey :: Auditoria-Google-Lighthouse](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-Auditoria-Google-Lighthouse)
