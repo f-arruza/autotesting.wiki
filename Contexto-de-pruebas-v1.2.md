@@ -16,7 +16,7 @@
 
 ## Objetivos del proceso de pruebas:
 
-El objetivo es utilizar el tipo de pruebas **E2E Testing** haciendo uso de la herramienta CyPress, para hacer la verificación correspondiente a cada una de las funcionalidades escogidas.
+El objetivo es utilizar el tipo de pruebas **E2E Testing** haciendo uso de la herramienta CyPress, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
 
 ## Funcionalidades a probar:
 
@@ -33,6 +33,6 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 
-* **Manual:** En la fase exploratoria
-* **Funcional:** Probando las funcionalidades seleccionados.
-* **Automática:** Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
+* **Manual:** E2E Testing
+* **Funcional:** Probando las funcionalidades seleccionadas.
+* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta CyPress sobre la aplicación web seleccionada.
