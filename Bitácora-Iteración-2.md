@@ -18,4 +18,4 @@
 | 23/08/2018 | Fernando Arruza | Documentar arquitectura. |
 | 23/08/2018 | Fernando Arruza | Actualizar la estrategia de pruebas arquitectura. |
 | 23/08/2018 | Fabian Triana | Pruebas Cypress sobre LimeSurvey en AWS. |
-| 24/08/2018 | Todos | Elaboración de video. |
+| 24/08/2018 | Todos | Elaboración de video con la explicación de MS-1 y MS-2. |
