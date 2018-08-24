@@ -11,6 +11,6 @@
       * [Iteración 2 (End-2-End Testing)](https://github.com/f-arruza/autotesting/wiki/Iteraci%C3%B3n-2-(End-2-End-Testing))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2)
           * [LimeSurvey :: Auditoria-Google-Lighthouse](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-Auditoria-Google-Lighthouse)
-          * [Arquitectura herramienta v1.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-AutoTesting-v1.2)
-          * [Contexto de pruebas v1.2](https://github.com/f-arruza/autotesting/wiki/contexto-pruebas-v1.2)
+          * [Arquitectura herramienta v1.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.2)
+          * [Contexto de pruebas v1.2]https://github.com/f-arruza/autotesting/wiki/Contexto-de-pruebas-v1.2
           * [E2E Testing](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-E2E-Testing)
