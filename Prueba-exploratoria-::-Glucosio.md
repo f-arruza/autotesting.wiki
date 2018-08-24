@@ -1,6 +1,4 @@
-# Prueba exploratoria :: Glucosio
-
-> Descripción de Glucosio:
+## Descripción de Glucosio:
 
 **Glucosio** es un proyecto de código abierto y gratuito, creado en 2015 por un grupo de desarrolladores de código abierto para desarrollar aplicaciones de Android, iOS y Firefox OS para la gestión e investigación de la diabetes. (Fuente: [Wikipedia](https://en.wikipedia.org/wiki/Glucosio)).
 
@@ -13,11 +11,13 @@ Actualmente, la diabetes afecta a más de 370 millones de personas en todo el mu
 * URL Repo: https://github.com/Glucosio/glucosio-android
 * Página oficial: https://www.glucosio.org/
 
-> Diagrama de Arquitectura:**
+## Diagrama de Arquitectura:
+
+Tecnología: Android
 
 ![](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/arq_glucosio.jpeg?raw=true)
 
-> Contexto de ejecución del proceso de pruebas
+## Contexto de ejecución del proceso de pruebas
 
 | Concepto | Valor |
 | ----- | ---- |
@@ -27,11 +27,11 @@ Actualmente, la diabetes afecta a más de 370 millones de personas en todo el mu
 | Funcional / No Funcional​ | Funcional |
 | Contexto de uso​ | Pruebas automatizadas |
 
-> Objetivos del proceso de pruebas. 
+## Objetivos del proceso de pruebas. 
 
 El objetivo que se tiene es el de aplicar métodos para validar y verificar las características funcionales de la aplicación y detectar los posibles fallos existentes.
 
->Funcionalidades a probar
+## Funcionalidades a probar
 
 1. Registrar lectura de parámetros incluyendo marca de tiempo, ver [imagen 1](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/imagen01.png) e [imagen 2](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/imagen02.png).
 * Nivel de glucemia.
@@ -51,7 +51,7 @@ El objetivo que se tiene es el de aplicar métodos para validar y verificar las 
 10. Ir a página para Donar al proyecto.
 11. Enviar invitaciones a un amigo.
 
-> Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
+## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia.
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 
@@ -59,9 +59,9 @@ El objetivo que se tiene es el de aplicar métodos para validar y verificar las 
 * **Funcional:** Probando las funcionalidades seleccionados.
 * **Automática:** Se ejecutarán procesos automatizados para validar las funcionalidades soportados sobre la herramienta desarrollada durante el curso.
 
-> Screenshots pruebas exploratorias:
+## Screenshots pruebas exploratorias:
 
-[Ver pruebas exploratorias ](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/)
+[Ver pruebas exploratorias](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/)
 
 
  
