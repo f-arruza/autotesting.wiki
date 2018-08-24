@@ -1,6 +1,6 @@
 # Prueba exploratoria :: Glucosio
 
-> Descripción de Omni Notes:
+> Descripción de Glucosio:
 
 **Glucosio** es un proyecto de código abierto y gratuito, creado en 2015 por un grupo de desarrolladores de código abierto para desarrollar aplicaciones de Android, iOS y Firefox OS para la gestión e investigación de la diabetes. (Fuente: [Wikipedia](https://en.wikipedia.org/wiki/Glucosio)).
 
