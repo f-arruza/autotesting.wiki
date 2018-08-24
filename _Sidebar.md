@@ -13,4 +13,4 @@
           * [LimeSurvey :: Auditoria-Google-Lighthouse](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-Auditoria-Google-Lighthouse)
           * [Arquitectura herramienta v1.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.2)
           * [Contexto de pruebas v1.2](https://github.com/f-arruza/autotesting/wiki/Contexto-de-pruebas-v1.2)
-          * [E2E Testing](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-E2E-Testing)
+             * [E2E Testing](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-E2E-Testing)
