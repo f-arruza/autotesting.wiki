@@ -1,6 +1,5 @@
 # Bitácora - Iteración 2
 
-
 | Fecha | Responsable | Descripción de la actividad |
 | ---- | ---- | ---- |
 | 18/08/2018 | Julian Picón | Ajuste wiki-GitHub Iteración 1 según observaciones Tutor. |
@@ -14,5 +13,9 @@
 | 21/08/2018 | Todos | Se selecciona la herramienta Cypress para iniciar las pruebas E2E de la aplicación Web seleccionada. De las cuatro (4) herramientas utilizadas en el taller nos pareció una alternativa interesante dado la posibilidad de diseñar pruebas complejas, la facilidad de instalación, uso y las opciones que ofrecer para la captura de evidencias. |
 | 22/08/2018 | Fernando Arruza | Desarrollo del Taller 2: End-2-End Testing. |
 | 22/08/2018 | Todos | Revisión de arquitectas de referencia propuestas para Herramienta de Automatización de Pruebas. |
-| 22/08/2018 | Julián Picón | Inicio pruebas Cypress. |
-| 23/08/2018 | Todos | Diseño de arquitectura: . |
+| 22/08/2018 | Julián Picón | Inicio pruebas Cypress sobre LimeSurvey en AWS. |
+| 23/08/2018 | Todos | Diseño de arquitectura: worker (ejecución de pruebas), herramienta de e2e testing, worker (generación de reportes), planificador, mensajería, repositorio de evidencias y portal de consulta. |
+| 23/08/2018 | Fernando Arruza | Documentar arquitectura. |
+| 23/08/2018 | Fernando Arruza | Actualizar la estrategia de pruebas arquitectura. |
+| 23/08/2018 | Fabian Triana | Pruebas Cypress sobre LimeSurvey en AWS. |
+| 24/08/2018 | Todos | Elaboración de video. |
