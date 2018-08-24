@@ -2,7 +2,7 @@
 
 LimeSurvey (anteriormente PHPSurveyor) es una aplicación open source para la aplicación de encuestas en línea, escrita en PHP y que utiliza bases de datos MySQL, PostgreSQL o MSSQL.
 
-**A quién va dirigida:** estudiantes, profesores, investigadores, encuestadores, público en general.
+**A quién va dirigida:** estudiantes, profesores, investigadores, encuestadores o público en general.
 
 * URL Repo: https://github.com/LimeSurvey/LimeSurvey
 * Página oficial: https://limesurvey.org
