@@ -1,6 +1,6 @@
 ## Información de la iteración
 
-* Rango de fecha: 
+* Rango de fecha: Agosto 20 al 26
 * Tema: End 2 End Testing
 
 ## Bitácora
