@@ -3,6 +3,12 @@
 ## Descripción de los escenarios
 ## Recorridos
 ## Pruebas ejecutadas 
+* Crear encuesta
+* Login
+* Eliminar encuesta
+* Buscar encuesta
+* Crear grupo de preguntas
+* Activar encuesta
 ## Hallazgos
 La utilización de herramientas para automatizar las pruebas necesarias para la aplicación brindan varios beneficios entre los cuales se encuentran:
 * Ejecución periódica de cada escenario planeado
