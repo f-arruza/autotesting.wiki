@@ -49,6 +49,10 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 1. crear grupo de preguntas 
 1. activar encuesta
 
+## Bitácora
+
+[Ver pruebas E2E](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-E2E-Testing)
+
 ## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
