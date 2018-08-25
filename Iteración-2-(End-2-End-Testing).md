@@ -9,6 +9,10 @@
  
 ## Objetivos
 
-1. Definir una estrategia de pruebas implementando End to End Testing
-1. Diseñar nueva versión de la arquitectura de la herramienta
-1. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web.
+1. Definir una estrategia de pruebas implementando End to End Testing.
+2. Diseñar nueva versión de la arquitectura de la herramienta.
+3. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web.
+
+## Arquitectura de la herramienta
+
+[Arquitectura herramienta](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.2)
