@@ -1,7 +1,14 @@
 # LimeSurvey :: E2E Testing
 
 ## Descripción de los escenarios
-## Recorridos
+* Login (exitoso e invalido)
+* Crear una encuesta
+* Crear preguntas
+* Consultar encuesta
+* Eliminar encuesta
+* Activar encuesta
+* Llenar encuesta
+
 ## Pruebas ejecutadas 
 * Crear encuesta
 * Login
