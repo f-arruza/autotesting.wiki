@@ -4,3 +4,11 @@
 ## Recorridos
 ## Pruebas ejecutadas 
 ## Hallazgos
+La utilización de herramientas para automatizar las pruebas necesarias para la aplicación brindan varios beneficios entre los cuales se encuentran:
+* Ejecución periódica de cada escenario planeado
+* Disminución de recursos al dejar las pruebas manuales donde no es necesario
+* Mejoramiento en los tiempos de entrega
+* Reducción de errores
+
+Se debe tener en cuenta al principio el tiempo invertido en conocer la herramienta que se va a utilizar para las pruebas.
+
