@@ -9,5 +9,6 @@
  
 ## Objetivos
 
-1. ---
-1. ---
+1. Definir una estrategia de pruebas implementando End to End Testing
+1. Diseñar nueva versión de la arquitectura de la herramienta
+1. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web.
