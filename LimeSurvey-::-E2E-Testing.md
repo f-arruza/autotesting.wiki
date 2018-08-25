@@ -1,22 +1,11 @@
 # LimeSurvey :: E2E Testing
 
 ## Descripción de los escenarios
+
 * Login (exitoso e invalido)
-
-![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/1.%20Login%20exitoso.gif)
-
 * Crear una encuesta
-
-![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/2.%20Crear%20encuesta.gif)
-
 * Crear preguntas
-
-![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/5.%20Crear%20grupo%20preguntas.gif)
-
 * Consultar encuesta
-
-![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/4.%20Buscar%20encuesta.gif)
-
 * Eliminar encuesta
 * Activar encuesta
 * Llenar encuesta
