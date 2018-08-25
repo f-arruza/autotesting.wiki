@@ -2,7 +2,13 @@
 
 ## Descripción de los escenarios
 * Login (exitoso e invalido)
+
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/1.%20Login%20exitoso.gif)
+
 * Crear una encuesta
+
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/2.%20Crear%20encuesta.gif)
+
 * Crear preguntas
 * Consultar encuesta
 * Eliminar encuesta
