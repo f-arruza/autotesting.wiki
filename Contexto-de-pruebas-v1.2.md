@@ -8,11 +8,23 @@
 
 | Concepto | Valor |
 | ----- | ---- |
-| Presupuesto de pruebas​ | 1 tester: $ 3.000.000 - Máquinas: $ 2.000.000 |
 | Tiempo disponible para pruebas​ | 12 hrs. |
 | Cobertura | Funcionalidades preseleccionadas a probar |
 | Funcional / No Funcional​ | Funcional |
 | Contexto de uso​ | Pruebas automatizadas |
+
+* Presupuesto proyectado
+
+|Persona | Horas/Semana |Presupuesto |
+| ----- | ---- | ---- |
+|Tester 1 | 20 | $ 1.300.000,00 |
+|Tester 2 | 20 | $ 1.300.000,00 |
+		
+| Maquina | Horas/Semana | Presupuesto |
+| ----- | ---- | ---- |
+| Equipo 1 | 10 | $ 900.000,00 |
+
+Se acuerda utilizar AWS como infraestructura para la realización de las pruebas. Se coloca como restricción de presupuesto los 100 dólares por integrante (Bono estudiantil), serían máximo 300 USD.
 
 ## Objetivos del proceso de pruebas:
 
