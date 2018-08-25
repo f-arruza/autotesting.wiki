@@ -9,6 +9,9 @@
 * Activar encuesta
 * Llenar encuesta
 
+[Ver configuración de pruebas en Cypress](https://github.com/f-arruza/autotesting/blob/master/docs/limesurvey.js).
+
+
 ## Pruebas ejecutadas 
 * Crear encuesta
 * Login
