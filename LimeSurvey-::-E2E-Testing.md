@@ -13,11 +13,27 @@
 
 
 ## Pruebas ejecutadas 
-* Crear encuesta
+
 * Login
-* Eliminar encuesta
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/1.%20Login%20exitoso.gif)
+
+* Crear encuesta
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/2.%20Crear%20encuesta.gif)
+
+* Consultar encuestas
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/3.%20Listar%20encuestas.gif)
+
 * Buscar encuesta
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/4.%20Buscar%20encuesta.gif)
+
 * Crear grupo de preguntas
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/5.%20Crear%20grupo%20preguntas.gif)
+
 * Activar encuesta
 ## Hallazgos
 La utilización de herramientas para automatizar las pruebas necesarias para la aplicación brindan varios beneficios entre los cuales se encuentran:
