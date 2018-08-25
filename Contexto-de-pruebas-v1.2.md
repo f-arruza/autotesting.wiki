@@ -8,23 +8,31 @@
 
 | Concepto | Valor |
 | ----- | ---- |
-| Tiempo disponible para pruebas​ | 12 hrs. |
+| Tiempo disponible para pruebas​ | 12 hrs x 4 semanas = 48 hrs. |
 | Cobertura | Funcionalidades preseleccionadas a probar |
 | Funcional / No Funcional​ | Funcional |
 | Contexto de uso​ | Pruebas automatizadas |
 
 * Presupuesto proyectado
 
-|Persona | Horas/Semana |Presupuesto |
-| ----- | ---- | ---- |
-|Tester 1 | 20 | $ 1.300.000,00 |
-|Tester 2 | 20 | $ 1.300.000,00 |
+|Persona | Horas | Valor x Hora (COP) | Presupuesto (COP) |
+| ----- | ---- | ---- | ---- |
+|Tester 1 | 20 | $ 65.000 | $ 1.300.000,00 |
+|Tester 2 | 20 | $ 65.000 | $ 1.300.000,00 |
+|Tester 3 | 18 | $ 65.000 | $ 1.170.000,00 |
+|**Subtotal** | 48 | $ 65.000 | $ 3.120.000,00 |
 		
-| Maquina | Horas/Semana | Presupuesto |
-| ----- | ---- | ---- |
-| Equipo 1 | 10 | $ 900.000,00 |
+| Máquina | Horas | Valor x Hora (COP) | Presupuesto (COP) |
+| ----- | ---- | ---- | ---- |
+| Equipo 1 (t2.medium: cpu 2 cores, ram 4 Gb ) | 40 | $ 139,2 | $ 5.568,00 |
+| Equipo 2 (t2.medium: cpu 2 cores, ram 4 Gb ) | 40 | $ 139,2 | $ 5.568,00 |
+| **Subtotal** | 80 | $ 139,2 | $ 11.136,00 |
 
-Se acuerda utilizar AWS como infraestructura para la realización de las pruebas. Se coloca como restricción de presupuesto los 100 dólares por integrante (Bono estudiantil), serían máximo 300 USD.
+| Presupuesto | Valor (COP) |
+| ----- | ---- |
+| **Total** | $ 3.131.136,00 |
+
+Se acuerda utilizar AWS como infraestructura para la realización de las pruebas. Se coloca como restricción de presupuesto los 100 dólares por integrante (Bono estudiantil), serían máximo 300 USD para toda la ejecución del proyecto. Aunque también contamos con 2250 hrs mensuales de la capa gratuita del servicio AWS EC2 (750 hrs x 3 cuentas). 
 
 ## Objetivos del proceso de pruebas:
 
