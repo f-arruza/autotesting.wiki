@@ -5,7 +5,7 @@
 
 ## Bitácora
 
-[Ver registro de actividades](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora---Iteraci%C3%B3n-3/)
+[Ver registro de actividades](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora-Iteraci%C3%B3n-3/)
  
 ## Objetivos
 
