@@ -14,3 +14,5 @@
           * [Arquitectura herramienta v1.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.2)
           * [Contexto de pruebas v1.2](https://github.com/f-arruza/autotesting/wiki/Contexto-de-pruebas-v1.2)
              * [E2E Testing](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-E2E-Testing)
+       * [Iteración 3 (Headless Testing)](https://github.com/f-arruza/autotesting/wiki/Iteraci%C3%B3n-3-(Headless-Testing))
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-3)
