@@ -2,7 +2,14 @@
 
 ## Diseño:
 
-https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/FlujoDePruebas.png
+A continuación se muestra una imagen que resume el ciclo planteada hasta ahora de pruebas y la propuesta de automatización de las mismas.
+
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/FlujoDePruebas.png?raw=true)
+
+1. Partiendo de que el **usuario ingresa al portal web** definido, este contará con la opción de digitar la URL de la aplicación Web corriendo o del Repositorio de la aplicación Móvil a probar, adicional carga los set de pruebas y define una matriz de pruebas, teniendo en cuenta caracteristicas de dispositivos, navegadores y versiones.
+1. Una vez se lanza el proceso de ejecución de pruebas, la **herramienta de pruebas inicia a trabajar** y determinara los tipos de pruebas a realizar y herramientas externas a emplear.
+1. Dado el caso de los tipos de pruebas se **levantan contenedores con especificaciones** pre establecidas en el servidor para llevar a cabo las pruebas.
+1. Una vez se haya terminado la ejecución de las pruebas se genera un reporte con el resultado de las pruebas, haciendo uso de una herramienta externa (en la imagen se mencionan varias, pero aún se esta validando su elección).
 
 ### Consideraciones técnicas:
 
