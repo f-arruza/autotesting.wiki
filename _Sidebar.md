@@ -17,3 +17,4 @@
        * [Iteración 3 (Headless Testing)](https://github.com/f-arruza/autotesting/wiki/Iteraci%C3%B3n-3-(Headless-Testing))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-3)
           * [Estrategia de pruebas](https://github.com/f-arruza/autotesting/wiki/IT3---Estrategia-de-pruebas)
+          * [Arquitectura herramienta v1.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.3)
