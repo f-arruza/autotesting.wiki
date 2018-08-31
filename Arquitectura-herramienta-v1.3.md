@@ -36,3 +36,13 @@ La arquitectura incluye cinco (5) servicios dispuestos en igual número de conte
 **Redis**: broker de mensajes, responsable de soportar la ejecución de tareas asincrónicas.
 
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTestingTool.png?raw=true)
+
+## Vistas de TestingTool
+### Administración de Proyectos
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/autotesting01.png?raw=true)
+### Administración de Aplicaciones
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/autotesting02.png?raw=true)
+### Administración de Planes de Pruebas
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/autotesting03.png?raw=true)
+### Configuración de un Actividad
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/autotesting04.png?raw=true)
