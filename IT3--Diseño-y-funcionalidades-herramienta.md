@@ -9,6 +9,10 @@
 7. Destrucción de de ambiente de pruebas.
 6. Construcción de informe de resultado de la ejecución de las pruebas.
 
+## Ideas para trabajos futuros
+1. Generación de set de pruebas para varias herramientas basado en modelos.
+2. Ejecución distribuida y concurrente de pruebas, ejemplo: hacer uso de infraestructura Cloud para soportar la ejecución.
+
 ## Diseño:
 
 A continuación se muestra una imagen que resume el ciclo planteada hasta ahora de pruebas y la propuesta de automatización de las mismas.
@@ -31,6 +35,5 @@ Por el momento se considera el uso de las siguientes herramientas Open-Source a 
 | Detox | Pruebas de cada gris E2E y Framework de automatización para aplicaciones móviles | https://github.com/wix/detox |
 | Docker Detox | Imagenes Docker para correr conjunto de pruebas Detox | https://github.com/MetaGenScope/docker-detox |
 | Mochawesome | Herramienta para la generación de reportes de frameworks de pruebas Javascript  | https://adamgruber.github.io/mochawesome/ |
-
 
 
