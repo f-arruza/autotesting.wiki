@@ -2,7 +2,7 @@
 
 ## Diseño:
 
-
+https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/FlujoDePruebas.png
 
 ### Consideraciones técnicas:
 
