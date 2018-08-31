@@ -14,3 +14,4 @@
 | 30/08/2018 | Fernando Arruza | Registro de datos de prueba en la aplicación Web **TestingTool** con el fin validar que el diseño cubre la propuesta funcional. |
 | 31/08/2018 | Fernando Arruza | Elaboración de documentación de la arquitectura de **TestingTool**. |
 | 31/08/2018 | Fernando Arruza | Revisión de alternativas de empaquetamiento en un contenedor de Docker de la herramienta Cypress y definición de propuesta de Dockerfile teniendo en cuenta elementos de entrada (set de pruebas), salida (evidencias)y ejecución integrada con **TestingTool**. |
+| 31/08/2018 | Fernando Arruza | Se encuentran varias configuraciones de contenedores Docker con [Cypress](https://github.com/cypress-io/cypress-docker-images), pero aún no se logra que se ejecuten las pruebas que diseñamos para la aplicación Web seleccionada. |
