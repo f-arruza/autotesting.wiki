@@ -1,5 +1,14 @@
 # Diseño y funcionalidades herramienta
 
+## Propuesta de Valor
+1. Definición de Plan de Pruebas Automatizadas, incluyendo: escenarios, matriz de pruebas, tipos de pruebas y herramienta a utilizar.
+2. Definición de cronograma de ejecución de pruebas.
+3. Generación de descriptor (**_docker-compose_**) de despliegue del ambiente de pruebas sobre contenedores de Docker. Favoreciendo la **PORTABILIDAD**.
+4. Auto-aprovisionamiento de ambiente de pruebas según cronograma de ejecución de pruebas.
+5. Ejecución de pruebas.
+7. Destrucción de de ambiente de pruebas.
+6. Construcción de informe de resultado de la ejecución de las pruebas.
+
 ## Diseño:
 
 A continuación se muestra una imagen que resume el ciclo planteada hasta ahora de pruebas y la propuesta de automatización de las mismas.
@@ -22,7 +31,6 @@ Por el momento se considera el uso de las siguientes herramientas Open-Source a 
 | Detox | Pruebas de cada gris E2E y Framework de automatización para aplicaciones móviles | https://github.com/wix/detox |
 | Docker Detox | Imagenes Docker para correr conjunto de pruebas Detox | https://github.com/MetaGenScope/docker-detox |
 | Mochawesome | Herramienta para la generación de reportes de frameworks de pruebas Javascript  | https://adamgruber.github.io/mochawesome/ |
-
 
 
 
