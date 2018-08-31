@@ -50,7 +50,7 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 1. Crear grupo de preguntas 
 1. Activar encuesta
 
-[Ver pruebas Headless](https://github.com/f-arruza/autotesting/wiki/LimeSurvey-::-E2E-Testing)
+[Ver pruebas Headless](https://github.com/f-arruza/autotesting/wiki/IT3---Headless-testing)
 
 ## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:
 
