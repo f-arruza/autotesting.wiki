@@ -20,3 +20,5 @@
           * [Arquitectura herramienta v1.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.3)
           * [Headless testing](https://github.com/f-arruza/autotesting/wiki/IT3---Headless-testing)
           * [Diseño y funcionalidades tool](https://github.com/f-arruza/autotesting/wiki/IT3--Dise%C3%B1o-y-funcionalidades-herramienta)
+          * [Demos y hallazgos](https://github.com/f-arruza/autotesting/wiki/IT3--Demos-y-hallazgos)
+
