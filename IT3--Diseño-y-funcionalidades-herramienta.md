@@ -6,7 +6,7 @@
 
 ### Consideraciones técnicas:
 
-Por el momento se considera el uso de las siguientes herramientas Open-Source a usar en el desarrollo de la herramienta de automatización de pruebas propuesta:
+Por el momento se considera el uso de las siguientes herramientas Open-Source a usar en el desarrollo de la herramienta de automatización de pruebas propuesta (aún se están validando con el equipo).
 
 | Herramienta | Descripción | Repositorio |
 | ----- | ----- | ----- |
