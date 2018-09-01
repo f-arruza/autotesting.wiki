@@ -6,8 +6,23 @@ En la iteración anterior, se tomo la decisión de trabajar con la herramienta C
 
 En la siguiente URL se pueden evidencias los screenshots de las pruebas realizadas en modo normal y headless de la aplicación bajo pruebas LimeSurvey con Cypress.
 
+Estan separados por directorios según el set de pruebas para el modo normal y otro que implemente Headless:
+
+Adicionalmente, se evidencia el consumo de memoria, los tiempos de respuesta, y otra información.
+
 https://github.com/f-arruza/autotesting/tree/master/images/limesurvey/Headless-limesurvey
 
-## Análisis (Comparación modo normal):
+## Análisis resultados
+
+Aplicación bajo pruebas: **LimeSurvey**
+Herramienta de pruebas End2End: **Cypress**
+
+| # Test | End2End | End2End con Headless |
+| ----- | ----- | ----- |
+| 1 | seg | seg |
+| 2 | seg | seg |
+| 3 | seg | seg |
+| 4 | seg | seg |
+| 5 | seg | seg |
 
 ....
