@@ -29,4 +29,13 @@ Herramienta de pruebas End2End: **Cypress**
 | 4 | 87.81 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test4-Result.PNG?raw=true) | 72 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test4-Headless-Result.PNG?raw=true)|
 | 5 | 88.51 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test5-Result.PNG?raw=true)| 69 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test5-Headless-Result.PNG?raw=true)|
 
-....
+## Tabulación datos
+
+https://docs.google.com/spreadsheets/d/1vUisMuMZYNESkVeBvBvamf3257Jg14YdFgYixhy5CVk/edit?usp=sharing
+
+## Gráfica End2End sin y con Headless
+
+A continuación se muestra la gráfica generada con los resultados de las pruebas realizadas al ejecutar Cypress en modo normal y activando Headless. En la cual se evidencia que para la mayoría de las pruebas en el segundo caso, es decir a modo Headless se reduce el tiempo de ejecución de las pruebas.
+
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/GraficaHeadless-LimeSurvey.png?raw=true)
+
