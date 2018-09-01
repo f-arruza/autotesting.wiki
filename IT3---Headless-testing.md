@@ -22,11 +22,11 @@ Aplicación bajo pruebas: **LimeSurvey**
 Herramienta de pruebas End2End: **Cypress**
 
 | # Test | End2End | End2End con Headless |
-| ----- | ----- | ----- |
-| 1 | 98.81 seg | 70.8 seg |
-| 2 | 88.24 seg | 69.6 seg |
-| 3 | 87.36 seg | 69 seg |
-| 4 | 87.81 seg | 72 seg |
-| 5 | 88.51 seg | 69 seg |
+| ----- | ----- | ----- | 
+| 1 | 98.81 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test1-Result.PNG?raw=true) | 70.8 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test1-Headless-Result.PNG?raw=true)| 
+| 2 | 88.24 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test2-Result.PNG?raw=true) | 69.6 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test2-Headless-Result.PNG?raw=true)|
+| 3 | 87.36 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test3-Result.PNG?raw=true) | 69 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test3-Headless-Result.PNG?raw=true)|
+| 4 | 87.81 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test4-Result.PNG?raw=true) | 72 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test4-Headless-Result.PNG?raw=true)|
+| 5 | 88.51 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Normal/Test5-Result.PNG?raw=true)| 69 seg [Ver](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/Headless-screenshots/Test5-Headless-Result.PNG?raw=true)|
 
 ....
