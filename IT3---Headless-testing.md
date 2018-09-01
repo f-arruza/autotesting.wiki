@@ -39,3 +39,15 @@ A continuación se muestra la gráfica generada con los resultados de las prueba
 
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/GraficaHeadless-LimeSurvey.png?raw=true)
 
+## Beneficios y Limitaciones
+
+### Beneficios:
+
+- La automatización de pruebas en modo cloud, y motores de integración continua que corren sin interfaz gráfica.
+- Reduce el consumo de recursos - evitando invocar componentes gráficos
+
+### Limitaciones:
+
+- En pruebas de desempeño los resultados pueden ser diferentes a los de un entorno real.
+
+
