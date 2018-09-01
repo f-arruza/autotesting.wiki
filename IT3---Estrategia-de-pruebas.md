@@ -37,7 +37,7 @@ Se acuerda utilizar AWS como infraestructura para la realización de las pruebas
 
 ## Objetivos del proceso de pruebas:
 
-El objetivo es utilizar el tipo de pruebas **Headless Testing** haciendo uso de la herramienta CyPress, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
+El objetivo es utilizar el tipo de pruebas **Headless Testing** haciendo uso de la herramienta Cypress, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
 
 ## Funcionalidades a probar:
 
@@ -56,6 +56,6 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 
-* **Manual:** E2E Testing
+* **Manual:** Headless Testing
 * **Funcional:** Probando las funcionalidades seleccionadas.
-* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta CyPress sobre la aplicación web seleccionada.
+* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta Cypress sobre la aplicación web seleccionada.
