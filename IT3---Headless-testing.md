@@ -23,10 +23,10 @@ Herramienta de pruebas End2End: **Cypress**
 
 | # Test | End2End | End2End con Headless |
 | ----- | ----- | ----- |
-| 1 | seg | seg |
-| 2 | seg | seg |
-| 3 | seg | seg |
-| 4 | seg | seg |
-| 5 | seg | seg |
+| 1 | 98.81 seg | seg |
+| 2 | 88.24 seg | seg |
+| 3 | 87.36 seg | seg |
+| 4 | 87.81 seg | seg |
+| 5 | 88.51 seg | seg |
 
 ....
