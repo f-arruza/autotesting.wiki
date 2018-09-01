@@ -12,6 +12,10 @@ Adicionalmente, se evidencia el consumo de memoria, los tiempos de respuesta, y 
 
 https://github.com/f-arruza/autotesting/tree/master/images/limesurvey/Headless-limesurvey
 
+## Video auto generado por Cypress
+
+https://github.com/f-arruza/autotesting/blob/master/images/limesurvey/Headless-limesurvey/limesurvey.js.mp4
+
 ## Análisis resultados
 
 Aplicación bajo pruebas: **LimeSurvey**
