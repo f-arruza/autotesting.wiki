@@ -24,3 +24,5 @@
 * X
 * Y
 * Z
+
+[¿Cómo mejorar tus Retrospectivas?](https://maytehermida.wordpress.com/2015/03/03/como-mejorar-tus-retrospectivas-la-tecnica-estrella-de-mar-starfish-retrospective/)
