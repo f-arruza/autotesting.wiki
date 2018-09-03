@@ -20,6 +20,7 @@
           * [Diseño y funcionalidades](https://github.com/f-arruza/autotesting/wiki/IT3--Dise%C3%B1o-y-funcionalidades-herramienta)
           * [Arquitectura herramienta v1.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.3)
           * [Headless testing](https://github.com/f-arruza/autotesting/wiki/IT3---Headless-testing)
+      * [Retrospectiva](https://github.com/f-arruza/autotesting/wiki/Retrospectiva-Sprint-1)
   * Sprint 2
       * [Iteración 1 (Random Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Random-Testing))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2.1)
