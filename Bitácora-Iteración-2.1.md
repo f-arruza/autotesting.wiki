@@ -2,6 +2,7 @@
 
 | Fecha | Responsable | Descripción de la actividad |
 | ---- | ---- | ---- |
+| 02/09/2018 | Todos | Retrospectiva del Sprint 1. |
 | 02/09/2018 | Fernando Arruza | Despliegue de herramienta **TestingTool** en instancia de AWS EC2. |
 | 02/09/2018 | Fernando Arruza | Configuración y pruebas de contenedor de docker con Cypress 3.1.0 y los navegadores: Chrome67 y Electron57. |
 | 02/09/2018 | Fernando Arruza | Ajustes en el modelo de entidades **TestingTool** para incluir campos necesarios para la generación del descriptor del entorno de ejecución (docker-compose). |
