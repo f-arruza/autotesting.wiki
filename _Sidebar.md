@@ -22,4 +22,4 @@
           * [Headless testing](https://github.com/f-arruza/autotesting/wiki/IT3---Headless-testing)
   * Sprint 2
       * [Iteración 1 (Random Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Random-Testing))
-          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitacora--Iteracion)
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2-1)
