@@ -6,7 +6,7 @@
 * Z
 
 ### Hacer más:
-* X
+* Apoyar más la ejecución del proyecto
 * Y
 * Z
 
