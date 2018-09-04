@@ -13,3 +13,4 @@
 | 03/09/2018 | Julian Picon | Se decide investigar mas en la herramienta https://github.com/appium/appium, debido a la gran documentación y colaboradores que tiene. |
 | 03/09/2018 | Julian Picon | Investigación Selenium Grid & Appium grid para la ejecución de los tests en paralelo https://www.youtube.com/watch?v=3qCVYTa2JuY *** https://www.youtube.com/watch?v=vXpskMkytD8&t=405s *** https://www.youtube.com/watch?v=RuCDce5u5Ns *** https://www.youtube.com/watch?v=CS3lZrtRnVo|
 | 04/09/2018 | Fernando Arruza | Se configura contenedor docker con WebdriverIO con Firefox y Chrome |
+| 04/09/2018 | Todos | Continuación del Taller 4: Random Testing. |
