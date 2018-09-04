@@ -6,6 +6,7 @@
 | 02/09/2018 | Fernando Arruza | Despliegue de herramienta **TestingTool** en instancia de AWS EC2. |
 | 02/09/2018 | Fernando Arruza | Configuración y pruebas de contenedor de docker con Cypress 3.1.0 y los navegadores: Chrome67 y Electron57. |
 | 02/09/2018 | Fernando Arruza | Ajustes en el modelo de entidades **TestingTool** para incluir campos necesarios para la generación del descriptor del entorno de ejecución (docker-compose). |
+| 02/09/2018 | Julian Picon | Revisión herramientas End2End para Móviles: https://github.com/ConSol/sakuli - https://github.com/wix/Detox - https://developer.android.com/training/testing/espresso/ |
 | 03/09/2018 | Todos | Lectura de Capítulo 4: Random Testing, con el objetivo de adquirir conocimiento en este tipo de pruebas. |
 | 03/09/2018 | Todos | Inicio del Taller 4: Random Testing, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de pruebas. |
 | 03/09/2018 | Fernando Arruza | Configuración y pruebas de contenedor de docker con [WebdriverIO](https://github.com/hulilabs/webdriverio). |
