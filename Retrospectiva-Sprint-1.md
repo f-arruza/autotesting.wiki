@@ -7,8 +7,8 @@
 
 ### Hacer más:
 * Apoyar más la ejecución del proyecto
-* Y
-* Z
+* Enfocar la investigación tecnológica hacia la realización del proyecto
+* Uso de las herramientas colaborativas para resolver dudas (foros, slack)
 
 ### Continuar haciendo:
 * Reuniones semanales
@@ -16,7 +16,7 @@
 * Cumplimiento de tareas
 
 ### Hacer menos:
-* X
+* Procrastinar con las tareas programadas
 * Y
 * Z
 
