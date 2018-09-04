@@ -1,7 +1,7 @@
 ## Retrospectiva Sprint 1
 
 ### Comenzar a hacer:
-* X
+* Hacer los talleres con tiempo para así apoyar más al proyecto
 * Y
 * Z
 
@@ -11,9 +11,9 @@
 * Z
 
 ### Continuar haciendo:
-* X
-* Y
-* Z
+* Reuniones semanales
+* Propuestas e ideas
+* Cumplimiento de tareas
 
 ### Hacer menos:
 * X
@@ -21,7 +21,7 @@
 * Z
 
 ### Dejar de hacer:
-* X
+* Esperar que los compañeros digan que hay que hacer.
 * Y
 * Z
 
