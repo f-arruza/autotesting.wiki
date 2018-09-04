@@ -11,3 +11,4 @@
 | 03/09/2018 | Todos | Inicio del Taller 4: Random Testing, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de pruebas. |
 | 03/09/2018 | Fernando Arruza | Configuración y pruebas de contenedor de docker con [WebdriverIO](https://github.com/hulilabs/webdriverio). |
 | 03/09/2018 | Julian Picon | Se decide investigar mas en la herramienta https://github.com/appium/appium, debido a la gran documentación y colaboradores que tiene. |
+| 03/09/2018 | Julian Picon | Investigación Selenium Grid & Appium grid para la ejecución de los tests en paralelo https://www.youtube.com/watch?v=3qCVYTa2JuY - https://www.youtube.com/watch?v=vXpskMkytD8&t=405s |
