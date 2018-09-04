@@ -32,8 +32,8 @@ Por el momento se considera el uso de las siguientes herramientas Open-Source a 
 | ----- | ----- | ----- |
 | Cypress | Herramienta para pruebas E2E para aplicaciones web | https://github.com/cypress-io/cypress |
 | Cypress Docker Images | Imagenes Docker con dependencias y navegadores | https://github.com/cypress-io/cypress-docker-images |
-| Detox | Pruebas de cada gris E2E y Framework de automatización para aplicaciones móviles | https://github.com/wix/detox |
-| Docker Detox | Imagenes Docker para correr conjunto de pruebas Detox | https://github.com/MetaGenScope/docker-detox |
-| Mochawesome | Herramienta para la generación de reportes de frameworks de pruebas Javascript  | https://adamgruber.github.io/mochawesome/ |
+| Detox _**(En análisis)**_ | Pruebas de caja gris E2E y Framework de automatización para aplicaciones móviles | https://github.com/wix/detox |
+| Docker Detox _**(En análisis)**_ | Imagenes Docker para correr conjunto de pruebas Detox | https://github.com/MetaGenScope/docker-detox |
+| Mochawesome _**(En análisis)**_ | Herramienta para la generación de reportes de frameworks de pruebas Javascript  | https://adamgruber.github.io/mochawesome/ |
 
 
