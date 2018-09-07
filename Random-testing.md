@@ -1,0 +1,14 @@
+# Random testing
+
+En esta iteración se realizaron pruebas utilizando dos(2) herramientas. Para las aplicaciones móviles (Glucosio y Omni-Notes) se utilizó la herramienta **"monkey"** disponible con Android Studio.
+
+## Glucosio App
+> ./adb shell monkey -p org.glucosio.android -v 10000
+
+El inicio demora unos segundos mientras termina de cargar el archivo.
+
+![alt text](https://github.com/f-arruza/autotesting/blob/master/images/glucosio/monkey_glucosio.gif)
+
+## Omni-Notes App
+
+## Limesurvey
