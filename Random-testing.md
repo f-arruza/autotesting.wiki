@@ -1,5 +1,3 @@
-# Random testing
-
 En esta iteración se realizaron pruebas utilizando dos(2) herramientas. Para las aplicaciones móviles (Glucosio y Omni-Notes) se utilizó la herramienta **"monkey"** disponible con Android Studio.
 
 ## Glucosio App
