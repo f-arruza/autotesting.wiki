@@ -1,6 +1,6 @@
 ## Información de la iteración
 
-* Rango de fecha: Agosto 27 a Septiembre 02
+* Rango de fecha: Septiembre 3 al 9
 * Tema: Random Testing
 
 ## Bitácora
