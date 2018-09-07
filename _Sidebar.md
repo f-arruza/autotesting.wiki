@@ -25,5 +25,5 @@
       * [Iteración 1 (Random Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Random-Testing))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2.1)
           * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v2.1)
-          * [Arquitectura herramienta](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v2.1)
+          * [Arquitectura herramienta v2.1](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v2.1)
           * [Random testing](https://github.com/f-arruza/autotesting/wiki/Random-testing)
