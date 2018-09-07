@@ -1,4 +1,4 @@
-# Arquitectura herramienta 
+# Versión 2.1 (Sprint.Iteración)
 
 Cabe mencionar que para esta iteración se sigue conservando la definición de arquitectura propuesta anteriormente, y es especificada en los siguientes links:
 
