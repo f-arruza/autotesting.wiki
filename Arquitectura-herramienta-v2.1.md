@@ -2,6 +2,8 @@
 
 Cabe mencionar que para esta iteración se sigue conservando la definición de arquitectura propuesta anteriormente, y es especificada en los siguientes links:
 
-https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.2
+[Arquitectura herramienta v1.1](Arquitectura-AutoTesting)
 
-https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.3
+[Arquitectura herramienta v1.2](Arquitectura-herramienta-v1.2)
+
+[Arquitectura herramienta v1.3](Arquitectura-herramienta-v1.3)
