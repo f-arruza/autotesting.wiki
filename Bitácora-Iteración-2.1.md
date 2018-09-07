@@ -17,4 +17,5 @@
 | 05/09/2018 | Julian Picon | Revisión herramientas generación de reportes https://docs.qameta.io/allure/ --- https://docs.cypress.io/guides/guides/reporters.html#Reporter-Options — |
 | 05/09/2018 | Fernando Arruza | Se realizan Random Testing a las aplicaciones Glucosio (Móvil) y Limesurvey (Web). |
 | 06/09/2018 | Fernando Arruza | Se buscan propuestas de contenedores de Docker que empaqueten la herramienta **Gremlin.JS**. Esta opción resulta interesante, por tanto, será probada ([enlace](https://www.gremlin.com/community/tutorials/how-to-install-and-use-gremlin-in-a-docker-container/)). |
+| 05/09/2018 | Julian Picon | Configuración herramienta Appium y primeras pruebas a móviles E2E |
 | 07/09/2018 | Fernando Arruza | Se documenta en la Wiki la configuración base sobre Docker de las herramientas: Cypress y WebdriverIO. |
