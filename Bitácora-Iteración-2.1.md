@@ -14,4 +14,6 @@
 | 03/09/2018 | Julian Picon | Investigación Selenium Grid & Appium grid para la ejecución de los tests en paralelo https://www.youtube.com/watch?v=3qCVYTa2JuY *** https://www.youtube.com/watch?v=vXpskMkytD8&t=405s *** https://www.youtube.com/watch?v=RuCDce5u5Ns *** https://www.youtube.com/watch?v=CS3lZrtRnVo|
 | 04/09/2018 | Fernando Arruza | Se configura contenedor docker con WebdriverIO con Firefox y Chrome |
 | 04/09/2018 | Todos | Continuación del Taller 4: Random Testing. |
-| 05/09/2018 | Julian Picon | Revisión herramientas generación de reportes https://docs.qameta.io/allure/ --- https://docs.cypress.io/guides/guides/reporters.html#Reporter-Options --- |
+| 05/09/2018 | Julian Picon | Revisión herramientas generación de reportes https://docs.qameta.io/allure/ --- https://docs.cypress.io/guides/guides/reporters.html#Reporter-Options — |
+| 05/09/2018 | Fernando Arruza | Se realizan Random Testing a las aplicaciones Glucosio (Móvil) y Limesurvey (Web). |
+| 06/09/2018 | Fernando Arruza | Se buscan propuestas de contenedores de Docker que empaqueten la herramienta **Gremlin.JS**. Esta opción resulta interesante, por tanto, será probada ([enlace](https://www.gremlin.com/community/tutorials/how-to-install-and-use-gremlin-in-a-docker-container/)). |
