@@ -9,4 +9,8 @@ El inicio demora unos segundos mientras termina de cargar el archivo.
 
 ## Omni-Notes App
 
+> ./adb shell monkey -p it.feio.android.omninotes -v 10000
+
+![Screenshot](https://github.com/julianpicon/MISO-AT-Workshop4/blob/master/MonkeyEnAndroid/screenshots/MonkeyTestinOmniNotes.gif)
+
 ## Limesurvey
