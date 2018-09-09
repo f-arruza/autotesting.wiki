@@ -28,3 +28,8 @@
           * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v2.1)
           * [Arquitectura herramienta v2.1](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v2.1)
           * [Random testing](https://github.com/f-arruza/autotesting/wiki/Random-testing)
+      * [Iteración 2 (Behavior-Driven Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-2-(Behavior-Driven-Testing))
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2.2)
+          * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v2.2)
+          * [Arquitectura herramienta v2.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v2.2)
+          * [Behavior-Driven testing](https://github.com/f-arruza/autotesting/wiki/Behavior-Driven-testing)
