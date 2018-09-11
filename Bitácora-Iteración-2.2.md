@@ -10,3 +10,4 @@
 | 10/09/2018 | Fernando Arruza | Modificación del modelo de dominio para incluir la variables de configuración requeridas para generar el ambiente para ejecución de pruebas para las herramientas: Cypress y WebdriverIO. |
 | 11/09/2018 | Fernando Arruza | Implementación de proceso de empaquetado archivos de configuración de ambiente para ejecución de pruebas: descriptor del entorno, descriptor de cada herramienta de prueba y casos de prueba a ejecutar. |
 | 11/09/2018 | Fernando Arruza | Se busca la mejor manera de parametrizar la resolución de pantalla para las pruebas en entornos Web. |
+| 11/09/2018 | Todos | Continuación del Taller 5: BDD utilizando Cucumber y Calabash, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de pruebas. |
