@@ -14,4 +14,4 @@
 | 11/09/2018 | Fernando Arruza | Se busca la mejor manera de parametrizar la resolución de pantalla para las pruebas en entornos Web. |
 | 11/09/2018 | Todos | Continuación del Taller 5: BDD utilizando Cucumber y Calabash, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de pruebas. |
 | 13/09/2018 | Julian Picon | Se logra consolidar reportes de las herramientas Cypress y WebDriver - Se documentan los pasos a seguir, dependencias y modo de obtener reportes para implementarlo en el proyecto. |
-| 13/09/2018 | Julian Picon | Especificación de herramientas e interacción para generación de reporte de pruebas [Herramienta reportes](https://github.com/f-arruza/autotesting/wiki/Herramienta-Reportes-1) |
+| 13/09/2018 | Julian Picon | Especificación de herramientas e interacción para generación de reporte de pruebas [Herramienta reportes](https://github.com/f-arruza/autotesting/wiki/Herramienta-Reportes-v1) |
