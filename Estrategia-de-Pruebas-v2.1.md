@@ -34,7 +34,7 @@ Se acuerda utilizar AWS como infraestructura para la realización de las pruebas
 
 ## Objetivos del proceso de pruebas:
 
-El objetivo es utilizar el tipo de pruebas **Headless Testing** haciendo uso de la herramienta Cypress, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
+El objetivo es utilizar el tipo de pruebas **Random Testing** haciendo uso de la herramienta Gremlins para la aplicación Web y Monkey-Android para las aplicaciones móviles, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
 
 ## Funcionalidades a probar:
 
