@@ -1,0 +1,1 @@
+https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/ModeloDatos_v2.png
