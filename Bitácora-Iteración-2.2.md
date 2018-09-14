@@ -8,6 +8,9 @@
 | 09/09/2018 | Julian Picon | Investigación herramienta generación de reportes|
 | 10/09/2018 | Fernando Arruza | Implementación de proceso de generación de descriptor de despliegue de ambiente para ejecución de pruebas. Se realiza basado en la configuración del Plan de Pruebas. |
 | 10/09/2018 | Fernando Arruza | Modificación del modelo de dominio para incluir la variables de configuración requeridas para generar el ambiente para ejecución de pruebas para las herramientas: Cypress y WebdriverIO. |
+| 10/09/2018 | Julian Picon | Se procede a utilizar la herramienta y se hacen experimentos https://adamgruber.github.io/mochawesome/ |
+| 11/09/2018 | Julian Picon | Generación de set de pruebas y configuración proyectos (Cypress y WebDriver) para generar reporte necesario |
 | 11/09/2018 | Fernando Arruza | Implementación de proceso de empaquetado archivos de configuración de ambiente para ejecución de pruebas: descriptor del entorno, descriptor de cada herramienta de prueba y casos de prueba a ejecutar. |
 | 11/09/2018 | Fernando Arruza | Se busca la mejor manera de parametrizar la resolución de pantalla para las pruebas en entornos Web. |
 | 11/09/2018 | Todos | Continuación del Taller 5: BDD utilizando Cucumber y Calabash, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de pruebas. |
+| 13/09/2018 | Julian Picon | Se logra consolidar reportes de las herramientas Cypress y WebDriver |
