@@ -36,7 +36,7 @@ El objetivo es utilizar el tipo de pruebas **Behavior Driven Testing** haciendo 
 
 ## Funcionalidades a probar:
 
-En esta iteración no se construyeron nuevos **TestCases** pruebas, ya que los esfuerzos estuvieron orientados a implementar características del core de nuestra propuesta de herramienta de automatización de pruebas **Autotesting**.
+En esta iteración no se construyeron nuevos **TestCases**, ya que los esfuerzos estuvieron orientados a implementar características del core de nuestra propuesta de herramienta de automatización de pruebas **Autotesting**.
 
 ## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:
 
