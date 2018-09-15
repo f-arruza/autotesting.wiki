@@ -7,6 +7,11 @@
 
 [Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
 
+# **Progreso reportado:**
+* MicroSprint 1 y 2, [ver video](https://vimeo.com/286637433).
+* Sprint 1, [ver video](https://vimeo.com/287762973).
+* MicroSprint 4 y 5, [ver video](https://vimeo.com/289989567).
+
 # **Aplicaciones seleccionadas**
 ### Móviles:
 * Omni-Notes ([repositorio](https://github.com/federicoiosue/Omni-Notes)).
