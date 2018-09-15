@@ -30,3 +30,8 @@ En color azul se señalan las nuevas entidades incluidas en el modelo:
 
 # Herramienta para la generación de Reportes
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/AutoTesting%20-%20Report%20generation%20tool.png?raw=true) 
+
+# Contenedor Emulador Android
+![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/ContainerAndroidEmulator.png)
+
+Se agrega el contenedor para la emulación de aplicaciones en Android, se están ejecutando pruebas y comprobando si es posible la emulación en IOS
