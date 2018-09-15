@@ -34,4 +34,4 @@ En color azul se señalan las nuevas entidades incluidas en el modelo:
 # Contenedor Emulador Android
 ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/ContainerAndroidEmulator.png)
 
-Se agrega el contenedor para la emulación de aplicaciones en Android, se están ejecutando pruebas y comprobando si es posible la emulación en IOS
+Se agrega el contenedor para la emulación de aplicaciones en Android, se están ejecutando pruebas.
