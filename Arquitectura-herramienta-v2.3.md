@@ -19,4 +19,4 @@ Se trabajó en la definición de nuevos contenedores Docker de herramientas que 
 * Herramienta para la realización de Random Testing sobre aplicaciones Móviles, Appium.
 
 A continuación, la vista despliegue de herramientas de pruebas para Aplicaciones Web
-![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/ModeloDatos_v2.png)
+![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_2.3.png)
