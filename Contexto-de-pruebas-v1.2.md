@@ -22,7 +22,7 @@
 |Tester 1 | 20 | $ 65.000 | $ 1.300.000,00 |
 |Tester 2 | 20 | $ 65.000 | $ 1.300.000,00 |
 |Tester 3 | 18 | $ 65.000 | $ 1.170.000,00 |
-|**Subtotal** | 48 | $ 65.000 | $ 3.120.000,00 |
+|**Subtotal** | 58 | $ 65.000 | $ 3.120.000,00 |
 		
 | Máquina | Horas | Valor x Hora (COP) | Presupuesto (COP) |
 | ----- | ---- | ---- | ---- |
@@ -38,7 +38,7 @@ Se acuerda utilizar AWS como infraestructura para la realización de las pruebas
 
 ## Objetivos del proceso de pruebas:
 
-El objetivo es utilizar el tipo de pruebas **E2E Testing** haciendo uso de la herramienta CyPress, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
+El objetivo es utilizar el tipo de pruebas **E2E Testing** haciendo uso de la herramienta Cypress, para hacer la validación correspondiente a cada una de las funcionalidades escogidas.
 
 ## Funcionalidades a probar:
 
@@ -59,4 +59,4 @@ Las siguientes funcionalidades son las contempladas a probar, debido al impacto 
 
 * **Manual:** E2E Testing
 * **Funcional:** Probando las funcionalidades seleccionadas.
-* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta CyPress sobre la aplicación web seleccionada.
+* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta Cypress sobre la aplicación web seleccionada.
