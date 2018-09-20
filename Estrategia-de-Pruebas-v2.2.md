@@ -42,6 +42,6 @@ En esta iteración no se construyeron nuevos **TestCases**, ya que los esfuerzos
 
 ~~Unidad~~ | ~~Integración~~ | **Sistema** | ~~Aceptación~~
 
-* **Manual:** N/A
+* **Manual:** Behavior Driven Testing.
 * **Funcional:** Probando las funcionalidades seleccionadas.
-* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramientas que proveen **Behavior Driven Testing**, tanto para web como para móviles.
+* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta Cucumber para la aplicación Web y Calabash-Android para las aplicaciones móviles sobre las aplicaciones seleccionadas.
