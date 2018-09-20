@@ -10,8 +10,8 @@
 
 ### Continuar haciendo:
 * Realizar reuniones semanales virtuales vía Google Hangouts, preferiblemente iniciando la semana para planear actividades a realizar.
-* Realizar lluvia de ideas en la reuniones virtuales y a través del grupo de WhatsApp.
-* Cumplir con las tareas en la fechas acordadas.
+* Realizar lluvia de ideas en las reuniones virtuales y a través del grupo de WhatsApp.
+* Cumplir con las tareas en las fechas acordadas.
 * Registrar las actividades realizadas en la Bitácora de la Wiki.
 * Mantener actualizada la Wiki.
 * Mantener la estandarización de los contenidos de la Wiki.
