@@ -10,4 +10,5 @@
 ## Objetivos
 
 1. Definir una estrategia de pruebas implementando Random Testing.
-3. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web.
+2. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web.
+3. Incorporar nuevas herramientas de pruebas.
