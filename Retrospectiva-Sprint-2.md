@@ -1,7 +1,7 @@
 ## Retrospectiva Sprint 2
 
 ### Comenzar a hacer:
-* Realizar reuniones diarias cuando estamos próximos a la cierre de Micro-Sprint y Sprint (daily meeting).
+* Realizar reuniones diarias cuando estemos próximos al cierre de Micro-Sprint y Sprint (daily meeting).
 
 ### Hacer más:
 * Apoyar más la ejecución del proyecto.
