@@ -44,4 +44,4 @@ En esta iteración no se construyeron nuevos _TestCases_, ya que los esfuerzos e
 
 * **Manual:** Visual Regression Testing.
 * **Funcional:** Probando las funcionalidades seleccionadas.
-* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta Cucumber para la aplicación Web y Calabash-Android para las aplicaciones móviles sobre las aplicaciones seleccionadas.
+* **Automática:** Se ejecutarán los procesos automatizados para validar las funcionalidades soportadas con la herramienta _ResembleJS_ sobre capturas de la pantalla de las aplicaciones seleccionadas.
