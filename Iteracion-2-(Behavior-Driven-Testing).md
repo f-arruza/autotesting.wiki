@@ -10,5 +10,5 @@
 ## Objetivos
 
 1. Definir una estrategia de pruebas implementando Behavior Driven Testing.
-2. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web.
+2. Implementar escenarios de pruebas en la tecnología escogida aplicada a la aplicación web y las móviles seleccionadas.
 3. Incorporar nuevas herramientas de pruebas.
