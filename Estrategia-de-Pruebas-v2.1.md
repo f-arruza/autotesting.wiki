@@ -38,7 +38,7 @@ El objetivo es utilizar el tipo de pruebas **Random Testing** haciendo uso de la
 
 ## Funcionalidades a probar:
 
-En las pruebas de software, las pruebas de mono (Monkey testing) son una técnica en la que el usuario prueba la aplicación o el sistema al proporcionar entradas aleatorias y verificar el comportamiento, o ver si la aplicación o el sistema fallarán.
+En las pruebas de software, las pruebas random (Monkey testing) son una técnica en la que el usuario prueba la aplicación o el sistema al proporcionar entradas aleatorias y verificar el comportamiento, o ver si la aplicación o el sistema fallarán.
 
 Por lo anterior no se tienen funcionalidades a probar, ya que depende de las herramientas las pruebas que estas lancen.
 
