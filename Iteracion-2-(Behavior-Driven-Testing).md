@@ -1,6 +1,6 @@
 ## Información de la iteración
 
-* Rango de fecha: Septiembre 3 al 9
+* Rango de fecha: Septiembre 10 al 16
 * Tema: Behavior Driven Testing
 
 ## Bitácora
