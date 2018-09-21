@@ -20,3 +20,6 @@ Se trabajó en la definición de nuevos contenedores Docker de herramientas que 
 
 A continuación, la vista despliegue de herramientas de pruebas para Aplicaciones Web
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_2.3.png)
+
+Despliegue herramientas de pruebas para aplicaciones moviles:
+![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png)
