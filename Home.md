@@ -20,8 +20,3 @@
 
 ### Web:
 * LimeSurvey ([repositorio](https://github.com/LimeSurvey/LimeSurvey)).
-
-## **Pruebas exploratorias**
-* [Omni-Notes](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Omni-Notes)
-* [Glucosio](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Glucosio)
-* [LimeSurvey](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-LimeSurvey)
