@@ -1,7 +1,7 @@
   * [Home](https://github.com/f-arruza/autotesting/wiki)
   * [Cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma)
   * [Herramientas de Pruebas](https://github.com/f-arruza/autotesting/wiki/Herramientas-de-Pruebas)
-  * Sprint 1
+  * **Sprint 1**
       * [Iteración 1 (Conceptos básicos)](https://github.com/f-arruza/autotesting/wiki/ITERACI%C3%93N-1--(Conceptos-b%C3%A1sicos))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora---Iteraci%C3%B3n-1)
           * Estrategia de pruebas y pruebas exploratorias
@@ -22,7 +22,7 @@
           * [Arquitectura herramienta v1.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v1.3)
           * [Headless Testing](https://github.com/f-arruza/autotesting/wiki/IT3---Headless-testing)
       * [Retrospectiva](https://github.com/f-arruza/autotesting/wiki/Retrospectiva-Sprint-1)
-  * Sprint 2
+  * **Sprint 2**
       * [Iteración 1 (Random Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Random-Testing))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-2.1)
           * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v2.1)
