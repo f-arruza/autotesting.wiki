@@ -21,9 +21,6 @@ Se trabajó en la definición de nuevos contenedores Docker de herramientas que 
 A continuación, la vista despliegue de herramientas de pruebas para Aplicaciones Web
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_2.3.png)
 
-Despliegue herramientas de pruebas para aplicaciones moviles:
-![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png)
-
 Se trabajó en la configuración en contenedores Docker que permitan contar con Emuladores Android con varias versiones del Sistema Operativo y Dispositivos:
 * Android 5.1.1 para Nexus 5.
 * Android 7.1.1 para Samsung Galaxy S6.
@@ -39,3 +36,6 @@ Esta emulación se logro únicamente en un equipo con Linux - Ubuntu instalado f
 * **Prueba Random Testing en Emulador**
 
 [Video Prueba Random Testing en Emulador Android](https://drive.google.com/file/d/1xv659oerhLDQwdnb8p0QljA6q_zZjCeS/view)
+
+Despliegue herramientas de pruebas para aplicaciones moviles:
+![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png)
