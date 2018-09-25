@@ -7,6 +7,9 @@
 
 [Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
 
+# **Aplicación Web AutoTesting**
+[Ir a la aplicación.](http://172.24.41.225)
+
 # **Progreso reportado**
 * MicroSprint 1 y 2, ver [video](https://vimeo.com/286637433).
 * Sprint 1, ver [video](https://vimeo.com/287762973).
