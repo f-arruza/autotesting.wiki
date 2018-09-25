@@ -7,7 +7,7 @@
 
 [Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
 
-# **Aplicación Web AutoTesting**
+# **Aplicación Web AutoTesting v1.0**
 [Ir a la aplicación.](http://172.24.41.225)
 
 # **Progreso reportado**
