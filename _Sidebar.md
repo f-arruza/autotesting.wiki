@@ -40,7 +40,7 @@
           * [Visual Regression Testing](https://github.com/f-arruza/autotesting/wiki/Visual-Regression-Testing)
       * [Retrospectiva](https://github.com/f-arruza/autotesting/wiki/Retrospectiva-Sprint-2)
   * **Sprint 3**
-      * [Iteración 3 (Generación de Datos)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Generación-de-Datos))
+      * [Iteración 1 (Generación de Datos)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Generación-de-Datos))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-3.1)
           * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v3.1)
           * [Arquitectura herramienta v3.1](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v3.1)
