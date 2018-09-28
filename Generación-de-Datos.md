@@ -19,4 +19,6 @@ Esto nos permite construir escenarios de pruebas que utilicen datos de entrada g
 Los datos generados tienen tipos de datos relacionados a su contexto de negocio, se generan de forma aleatoria pero sin dejar de ser realistas.
 
 **Integración con herramientas de pruebas:**
+
+Los elementos incluidos en esta iteración, se les colocó la etiqueta **NUEVO!!!**.
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_3.1.png?raw=true)
