@@ -8,7 +8,9 @@ Generar los datos de forma automática utilizando alguna herramienta que los pro
 
 Hoy en día, existen herramientas como [Mocharoo](https://mockaroo.com) que permiten generar datos de manera automática utilizando estrategias que pretenden garantizar un equilibrio entre la generación sin sentido (100% aleatorios) y la generación de datos cercano a lo real.
 
-**En nuestra implementación** hemos creado el mecanismo de integración entre las API de automatización de pruebas: * Webdriver.io
+## Nuestra propuesta:
+Hemos creado el mecanismo de integración entre las API de automatización de pruebas: 
+* Webdriver.io
 * Webdriver.io + Cucumber
 * Cypress
 
