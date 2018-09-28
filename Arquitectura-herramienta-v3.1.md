@@ -19,4 +19,6 @@ Se trabajó en la definición de nuevos contenedores Docker de herramientas que 
 * Servicio Web para la consulta en reportes de resultados en línea (Nginx).
 * Herramienta para el monitoreo de recursos de los contenedores (Grafana).
 
-A continuación, la vista despliegue de herramientas de pruebas para Aplicaciones Web
+A continuación, la vista despliegue de herramientas de pruebas para Aplicaciones Web:
+
+https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_3.1.png
