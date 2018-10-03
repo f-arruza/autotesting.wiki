@@ -11,5 +11,5 @@
 
 1. Desarrollar una aplicación que permita automatizar procesos de pruebas.
 2. Identificar puntos clave dentro de las aplicaciones que se vean beneficiadas al hacer uso de pruebas automáticas.
-3. Implementar técnicas de Generación automática de datos, Mutation Testing y Diseño de Experimentos.
+3. Implementar técnicas de Generación automática de datos.
 4. Definir la arquitectura que seguirá la herramienta de pruebas desarrollada.
