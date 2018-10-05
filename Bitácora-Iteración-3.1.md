@@ -8,4 +8,5 @@
 | 26/09/2018 | Julian P.| Instalación de herramienta Appium e investigación de generación de pruebas. |
 | 27/09/2018 | Fernando Arruza | Realización de pruebas de nueva configuración y ajustes en la herramienta **AutoTesting** para que incluya el contenedor Docker con Nginx en el descriptor de despliegue del ambiente de pruebas. |
 | 27/09/2018 | Fernando Arruza | Búsqueda de herramienta existentes, gratuitas y con posibilidades de desplegar en contenedores Docker, que permite el monitoreo de servicios y recursos de hardware. La alternativa más interesante encontrada es [Grafana](https://grafana.com). |
+| 27/09/2018 | Fabian Triana | Investigación y pruebas de integración de la herramienta de generación de datos Mockaroo con Webdriverio |
 | 28/09/2018 | Fernando Arruza | Elaboración de documentación de arquitectura v3.1. |
