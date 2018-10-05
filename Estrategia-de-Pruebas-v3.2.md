@@ -36,7 +36,7 @@ El objetivo es utilizar la técnica **Mutation Testing** para medir sistemática
 
 ## Funcionalidades a probar:
 
-En esta iteración no se construyeron nuevos _TestCases_, ya que los esfuerzos estuvieron orientados a aumentar el número de herramientas de pruebas integradas con **Autotesting**, esto con el objetivo de soportar los tipos de pruebas vistos en el curso tanto para aplicaciones Web como Móviles.
+En esta iteración no se construyeron nuevos _TestCases_, ya que los esfuerzos estuvieron orientados a aumentar el número de herramientas de pruebas integradas con **Autotesting**, esto con el objetivo de soportar los tipos de pruebas vistos en el curso tanto para aplicaciones Web como Móviles. Se incluye la herramienta **Resemble.JS** para la realización de Visual Regression Testing y herramientas complementarias: servidor Web para publicación de reportes de resultados de pruebas (**Nginx**) y compendio de herramientas para el monitoreo de métricas operacionales de los contenedores (**Prometeus + Grafana**).
 
 ## Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:
 
