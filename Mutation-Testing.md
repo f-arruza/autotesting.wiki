@@ -1,0 +1,1 @@
+En esta iteración no se construyeron nuevos **TestCases**, ya que los esfuerzos estuvieron orientados a implementar características del core de nuestra propuesta de herramienta de automatización de pruebas **Autotesting**.
