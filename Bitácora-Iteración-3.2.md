@@ -4,6 +4,7 @@
 | ---- | ---- | ---- |
 | 01/10/2018 y 02/10/2018 | Fernando Arruza | Creación e integración de configuración de contenedores Docker con herramienta para el monitoreo de servicios y recursos de hardware. La configuración incluye: prometheus, alertmanager, cadvisor y grafana. |
 | 03/10/2018 | Todos | Inicio del Taller 8: Mutation Testing, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de técnica. |
+| 03/10/2018 | Julian Picon | Generación de Datos para pruebas con Fake.js e integración a pruebas End2End |
 | 04/10/2018 y 05/10/2018 | Fernando Arruza | Creación e integración de configuración de contenedor Docker con ResembleJS para realizar pruebas de tipo Visual Regression Testing. |
 | 04/10/2018 y 05/10/2018 | Todos | Continuación del Taller 8: Mutation Testing, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de técnica. |
 | 04/10/2018 | Fabian Triana | Investigación y uso de herramientas como Appium Inspector y UIAutomatorViewer para tomar los elementos (id, class, text) de las aplicaciones moviles (Omninotes y Glucosio) |
