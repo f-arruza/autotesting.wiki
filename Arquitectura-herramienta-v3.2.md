@@ -40,7 +40,7 @@ Vista de herramienta para el monitoreo de recursos **Grafana**, tomada de la [p�
 
 **AlertManager**: herramienta que permite el envío de notificaciones generadas producto del cumplimiento de reglas definidas sobre métricas de estado de recursos hardware y software. Permite envío multi-canal: email, slack, SMS, mensajes push, etc.
 
-**CadVisor**: herramienta que permite obtener variables de estado de contenedores Docker.
+**cAdVisor**: herramienta que permite obtener variables de estado de contenedores Docker.
 
 **Grafana**: herramienta para la visualización en tiempo real de métricas de estado de recursos hardware y software. Permite la construcción de Dashboard para el monitoreo de métricas.
 
