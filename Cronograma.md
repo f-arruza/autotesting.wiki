@@ -9,3 +9,4 @@
 | Sprint 2 |  [Iteración 2 (Behavior-Driven Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-2-(Behavior-Driven-Testing)) | Septiembre 10 al 16 |
 | Sprint 2 |  [Iteración 3 (Visual Regression Testing)](https://github.com/f-arruza/autotesting/wiki/Iteración-3-(Visual-Regression-Testing)) | Septiembre 17 al 23 |
 | Sprint 3 |  [Iteración 1 (Generación de Datos)](https://github.com/f-arruza/autotesting/wiki/Iteracion-1-(Generación-de-Datos)) | Septiembre 24 al 30 |
+| Sprint 3 |  [Iteración 2 (Mutation Testing)](https://github.com/f-arruza/autotesting/wiki/Iteracion-2-(Mutation-Testing))) | Octubre 1 al 7 |
