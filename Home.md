@@ -8,7 +8,7 @@
 [Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
 
 # **Aplicación Web AutoTesting v1.0**
-[Ir a la aplicación.](http://172.24.41.225)
+[Ir a la aplicación](http://172.24.41.225) (desplegada en isCloud Uniandes).
 
 # **Progreso reportado**
 * MicroSprint 1 y 2, ver [video](https://vimeo.com/286637433).
