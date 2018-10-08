@@ -34,7 +34,7 @@ Vista de herramienta para el monitoreo de recursos **Grafana**, tomada de la [p�
 
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/monitoring.png?raw=true)
 
-**Componentes:**
+### Componentes:
 
 **Prometheus:** herramienta que garantiza la consolidación y almacenamiento de métricas de estado de recursos hardware y software. Expone la información a través de un API REST.
 
@@ -44,6 +44,6 @@ Vista de herramienta para el monitoreo de recursos **Grafana**, tomada de la [p�
 
 **Grafana**: herramienta para la visualización en tiempo real de métricas de estado de recursos hardware y software. Permite la construcción de Dashboard para el monitoreo de métricas.
 
-**Dashboard construido sobre Grafana:**
+### Dashboard construido sobre Grafana:
 
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/dashboard_grafana.png?raw=true)
