@@ -11,3 +11,4 @@
 | 05/10/2018 | Fabian Triana | Generación de pruebas E2E para aplicaciones móviles (Omninotes y Glucosio) utilizando la integración de las Herramientas Appium y WebdriverIO Mode Standalone |  
 | 06/10/2018 | Fernando Arruza | Despliegue de aplicación en MVs: Autotesting WebApp (http://172.24.41.225/), Grafana de WebApp (http://172.24.41.225:8081/d/w_F-QE0iz/autotesting-app?orgId=1) y Grafana  de Entorno de pruebas (http://172.24.42.125:8088). |
 | 06/10/2018 | Fernando Arruza | Elaboración de documentación de arquitectura v3.2. |
+| 07/10/2018 | Todos | Elaboración de videos demostrativos de los avances de los microsprint 7 y 8. |
