@@ -15,6 +15,7 @@
 * Sprint 1, ver [video](https://vimeo.com/287762973).
 * MicroSprint 4 y 5, ver [video](https://vimeo.com/289989567).
 * Sprint 2, ver [video 1](https://vimeo.com/291148683) / [video 2](https://drive.google.com/file/d/1xv659oerhLDQwdnb8p0QljA6q_zZjCeS/view).
+* MicroSprint 7 y 8, ver [video](XYZ).
 
 # **Aplicaciones seleccionadas**
 ### Móviles:
