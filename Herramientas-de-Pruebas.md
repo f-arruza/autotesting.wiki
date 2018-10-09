@@ -6,3 +6,4 @@
 | WebdriverIO 4.13.2 + Cucumber v1.0.2 | Behavior-Driven Testing | docker-compose run --rm webdriverio-cucumber wdio | Selenium Grid Hub v3.14.0 y Google Chrome v69 |
 | Mochawesome v3.0.3 | N/A | docker-compose run --rm report_builder | ReportBuilder |
 | Resemble.JS v2.10.3 | Visual Regression Testing | docker-compose run --rm resemblejs | Comparación de ScreenShot para determinar porcentaje de similitud |
+| MDroid+ v1.0.0 | Mutation Testing | docker-compose run --rm mdroidplus | Generación de mutantes para aplicaciones Android |
