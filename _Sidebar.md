@@ -50,3 +50,8 @@
           * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v3.2)
           * [Arquitectura herramienta v3.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v3.2)
           * [Mutation Testing](https://github.com/f-arruza/autotesting/wiki/Mutation-Testing)
+      * [Iteración 3 (Diseño de Experimentos)](https://github.com/f-arruza/autotesting/wiki/Iteracion-3-(Diseño-de-Experimentos))
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-3.3)
+          * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v3.3)
+          * [Arquitectura herramienta v3.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v3.3)
+          * [Diseño de Experimentos](https://github.com/f-arruza/autotesting/wiki/Diseño-de-Experimentos)
