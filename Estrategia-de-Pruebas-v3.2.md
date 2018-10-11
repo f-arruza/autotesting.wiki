@@ -44,4 +44,4 @@ En esta iteración no se construyeron nuevos _TestCases_, ya que los esfuerzos e
 
 * **Manual:** Pruebas exploratorias manuales de las funcionalidades
 * **Funcional:** Probando las funcionalidades seleccionadas.
-* **Automática:** integración de herramienta para la generación de datos.
+* **Automática:** integración de herramienta para realizar Mutation Testing.
