@@ -7,3 +7,4 @@
 | 10/10/2018 | Fernando Arruza | Configuración de contenedor Docker con **Stryker for Angular**, framework para la generación de mutantes sobre aplicaciones web implementadas con Angular. No se finaliza la tarea debido a que la herramienta se bloquea después de generar el sandbox y cambiar el WORKDIR a esta carpeta. Se prueban varias configuraciones pero no se logra que funcione. |
 | 10/10/2018 | Fernando Arruza | Se despliega en GRID de contenedores Docker orquestado por **Selenium Hub**. El GRID está compuesto por 2 contenedores con emuladores Android (Nexus 5 con Android v5.1.1 y Samsung Galaxy s6 con Android v7.1.1) y 1 contenedor con un dispositivo real conectado por USB. Se logra el funcionamiento de los emuladores mas no el dispositivo real. |
 | 11/10/2018 | Fernando Arruza | Documentación de la arquitectura v3.3. |
+| 12/10/2018 | Fernando Arruza | Elaboración de Reporte del Spring 3. |
