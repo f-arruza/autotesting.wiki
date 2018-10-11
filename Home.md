@@ -3,6 +3,9 @@
 * Fabián Triana (wf.triana@uniandes.edu.co)
 * Fernando Arruza (f.arruza@uniandes.edu.co)
 
+# Contexto
+Hemos creado una nueva empresa de desarrollo y contamos con la fortuna de hacer parte de un programa de apoyo a startups de la empresa MISO4208. Esta empresa que nos está apoyando solo tiene una condición: la solución que desarrollamos tiene que brindar la posibilidad a empresas de realizar procesos de pruebas automáticas sobre sus aplicaciones. Como MISO4208 es una empresa reconocida mundialmente nos ha brindado una lista de aplicaciones cuyas empresas están realmente interesadas en hacer validación de su solución. Sin embargo, MISO4208 es una empresa que piensa en los startups primero y nos ha permitido que escojamos las aplicaciones que servirán de base para la propuesta. De esta forma, nosotros debemos realizar al finalizar el cada sprint una presentación donde mostremos los avances que se han tenido. Sin embargo, como esta convocatoria les permite a las otras empresas interesadas ver todos los proyectos que se están adelantando en la convocatoria debemos llevar una wiki donde constantemente estemos reportando las decisiones y propuestas que nos permiten construir nuestra solución. Finalmente, como el código Open Source es el que realmente hace al mundo mejor, MISO4208 tiene una política de que todo lo desarrollado en sus convocatorias debe ser accesible públicamente.
+
 # **Cronograma - Iteraciones por Sprint**
 
 [Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
