@@ -1,6 +1,6 @@
 # Generación de Datos de Entrada
 
-Uno de los elementos importantes a tener en cuenta en la construcción de casos de prueba, son los datos de entrada a utilizar para validar diferentes escenarios y flujos planteados en el alcance. Es importante que los datos simulen el entorno productivo, donde participan muchísimos usuarios con patrones diferentes de comportamiento y uso de las aplicaciones, por tanto, puede sugir un volumen infinito de datos con características muy variadas.
+Uno de los elementos importantes a tener en cuenta en la construcción de casos de prueba, son los datos de entrada a utilizar para validar diferentes escenarios y flujos planteados en el alcance. Es importante que los datos simulen el entorno productivo, donde participan muchísimos usuarios con patrones diferentes de comportamiento y uso de las aplicaciones, por tanto, puede surgir un volumen infinito de datos con características muy variadas.
 
 Generar los datos de forma manual puede sesgar el alcance de las variantes introducidas en el ejercicio de pruebas, ya que estarán ajustados a los patrones de uso propios de la persona que diseñe los escenarios y no coincidirán con el uso del sistema en el mundo real.
 
@@ -16,7 +16,7 @@ Hemos creado el mecanismo de integración entre las API de automatización de pr
 
 Esto nos permite construir escenarios de pruebas que utilicen datos de entrada generados en tiempo de ejecución, por tanto, para una se soportará en información de entrada diferente lo que permite hacerlos más robustos.
 
-Los datos generados tienen tipos de datos relacionados a su contexto de negocio, se generan de forma aleatoria pero sin dejar de ser realistas.
+Los datos generados tienen tipos de datos relacionados a su contexto de negocio, se generan de forma aleatoria, pero sin dejar de ser realistas.
 
 **Integración con herramientas de pruebas:**
 
