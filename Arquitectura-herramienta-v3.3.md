@@ -28,7 +28,7 @@ Se trabajó en la definición de nuevos contenedores Docker de herramientas que 
 
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_3.3_1.png?raw=true)
 
-**Stryker for Angular:** herramienta para realizar **Mutation Testing** a través de modificaciones que generan el el código fuente de aplicaciones Web implementadas con Angular, que se espera que sean controladas durante la ejecución de pruebas unitarias. En la ejecución del contenedor se está presentando con inconveniente al definir como WORKDIR la carpeta del sandbox, ver siguiente imagen. 
+**Stryker for Angular:** herramienta para realizar **Mutation Testing** a través de modificaciones que generan el código fuente de aplicaciones Web implementadas con Angular, que se espera que sean controladas durante la ejecución de pruebas unitarias. En la ejecución del contenedor se está presentando con inconveniente al definir como WORKDIR la carpeta del sandbox, ver siguiente imagen. 
 
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/ejecucion_stryker.png?raw=true)
 
@@ -47,9 +47,9 @@ Vista de despliegue de GRID de contenedores de emuladores presentada en [Arquite
 ##### Emulador Nexus 5 con Android 5.1.1
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/grid_emulador_nexus5.png?raw=true)
 
-#### Vista de despliegue de herramientas para pruebas y complementarios propuestas en esta iteración:
+#### Vista de despliegue de herramientas para pruebas y complementarias propuestas en esta iteración:
 ![Screenshot](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_3.3_2.png?raw=true)
 
-**MDroid+:** herramienta para realizar **Mutation Testing** a través de modificaciones que generan el el código fuente de aplicaciones Móviles implementadas con Android, que se espera que sean controladas durante la ejecución de pruebas unitarias.
+**MDroid+:** herramienta para realizar **Mutation Testing** a través de modificaciones que generan el código fuente de aplicaciones Móviles implementadas con Android, que se espera que sean controladas durante la ejecución de pruebas unitarias.
 
 **Gradle + SDK 26 (Android 8.0):** herramienta que recibe el código fuente de una aplicación implementada con Android, lo compila y genera el instalador APK.
