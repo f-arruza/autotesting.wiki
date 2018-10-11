@@ -32,7 +32,7 @@ A continuación se detalla la estrategia de pruebas seguida para la implementaci
 
 ## Objetivos del proceso de pruebas:
 
-El objetivo es utilizar la técnica **Mutation Testing** para medir sistemáticamente la calidad de una suite de pruebas.
+El objetivo es continuar utilizando la técnica **Mutation Testing** para medir sistemáticamente la calidad de una suite de pruebas.
 
 ## Funcionalidades a probar:
 
