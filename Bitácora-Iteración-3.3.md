@@ -12,3 +12,4 @@
 | 11/10/2018 | Julian P. | Pruebas de concepto Calabash-Docker https://github.com/sayonetech/docker-calabash-android y https://www.genymotion.com/ |
 | 11/10/2018 | Fabian Triana | Ejecución de pruebas móviles en contenedor Samsung Galaxy 5.1 con Appium y Cliente WebdriverIO |
 | 12/10/2018 | Fernando Arruza | Elaboración de Reporte del Spring 3. |
+| 12/10/2018 | Todos | Elaboración de video demostrativo. |
