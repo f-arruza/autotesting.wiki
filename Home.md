@@ -26,6 +26,7 @@ Hemos creado una nueva empresa de desarrollo y contamos con la fortuna de hacer 
 * MicroSprint 4 y 5, ver [video](https://vimeo.com/289989567).
 * Sprint 2, ver [video 1](https://vimeo.com/291148683) / [video 2](https://drive.google.com/file/d/1xv659oerhLDQwdnb8p0QljA6q_zZjCeS/view).
 * MicroSprint 7 y 8, ver [video 1](https://drive.google.com/file/d/1HS3zFNhtMXElJrBteVK1veaPCcpKQNbf/view?usp=sharing) y [video 2](https://drive.google.com/file/d/13tUAsZsk8F9BQpBvNVQg3hTXekjRD1ZO/view).
+* Sprint 3, ver [video](#).
 
 # **Aplicaciones seleccionadas**
 ### Móviles:
