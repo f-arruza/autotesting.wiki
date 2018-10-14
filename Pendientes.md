@@ -1,7 +1,7 @@
-* Colocar el Issues en repositorio de Stryker preguntando por la solución al inconveniente que tenemos en la ejecución.
-* Integrar herramienta de Generación de Datos con herramienta BDT: modificar los Step Definitions que generan entrada de datos, preprocesar los escenarios de pruebas inyectando los datos.
-* Implementar herramienta para Random Testing sobre aplicaciones móviles, incorporando la Generación de Datos.
-* Integrar las siguientes herramientas en un flujo de proceso: mutation testing, android-builder, BDT y reporte.
-* Modificar los Step Definitions de herramienta BDT para que tomen ScreenShot al finalizar cada step.
-* Implementar proceso VRT: comparar los ScreenShot de ejecución X con los ScreenShot de la ejecución Y. Las ejecuciones pueden corresponder a la misma versión de la aplicación pero utilizando mutaciones.
-* Incorporar el campo VERSION en la configuración de la aplicación.
+1. Colocar el Issues en repositorio de Stryker preguntando por la solución al inconveniente que tenemos en la ejecución.
+2. Integrar herramienta de Generación de Datos con herramienta BDT: modificar los Step Definitions que generan entrada de datos, preprocesar los escenarios de pruebas inyectando los datos.
+3. Implementar herramienta para Random Testing sobre aplicaciones móviles, incorporando la Generación de Datos.
+4. Integrar las siguientes herramientas en un flujo de proceso: mutation testing, android-builder, BDT y reporte.
+5. Modificar los Step Definitions de herramienta BDT para que tomen ScreenShot al finalizar cada step.
+6. Implementar proceso VRT: comparar los ScreenShot de ejecución X con los ScreenShot de la ejecución Y. Las ejecuciones pueden corresponder a la misma versión de la aplicación pero utilizando mutaciones.
+7. Incorporar el campo VERSION en la configuración de la aplicación.
