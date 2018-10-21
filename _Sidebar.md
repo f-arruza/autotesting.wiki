@@ -56,3 +56,6 @@
           * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v3.3)
           * [Arquitectura herramienta v3.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v3.3)
       * [Retrospectiva](https://github.com/f-arruza/autotesting/wiki/Retrospectiva-Sprint-3)
+  * **Sprint 4**
+      * [Iteración 1](https://github.com/f-arruza/autotesting/wiki/Iteracion-1)
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-4.1)
