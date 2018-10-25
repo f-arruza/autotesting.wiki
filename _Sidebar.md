@@ -59,3 +59,7 @@
   * **Sprint 4**
       * [Iteración 1 (Herramienta Automatización)](https://github.com/f-arruza/autotesting/wiki/Iteración-1-(Herramienta-Automatización))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-4.1)
+      * [Iteración 2 (Chaos Engineering)](https://github.com/f-arruza/autotesting/wiki/Iteración-2-(Chaos-Engineering))
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-4.2)
+          * [Estrategia de Pruebas](https://github.com/f-arruza/autotesting/wiki/Estrategia-de-Pruebas-v4.2)
+          * [Arquitectura herramienta v4.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v4.2)
