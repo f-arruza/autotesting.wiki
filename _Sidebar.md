@@ -3,7 +3,7 @@
   * [Herramientas Incorporadas](https://github.com/f-arruza/autotesting/wiki/Herramientas-de-Pruebas-y-Complementarias)
   * [Pendientes](https://github.com/f-arruza/autotesting/wiki/Pendientes)
   * **Sprint 1**
-      * [Iteración 1 (Conceptos básicos)](https://github.com/f-arruza/autotesting/wiki/ITERACI%C3%93N-1--(Conceptos-b%C3%A1sicos))
+      * [Iteración 1 (Conceptos básicos)](https://github.com/f-arruza/autotesting/wiki/Iteración-1-(Conceptos-b%C3%A1sicos))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora---Iteraci%C3%B3n-1)
           * Estrategia de pruebas y pruebas exploratorias
              * [[Móvil] Omni-Notes](https://github.com/f-arruza/autotesting/wiki/Prueba-exploratoria-::-Omni-Notes)
