@@ -1,6 +1,6 @@
 | Actividad | Responsable |
 | ----- | ----- |
-| Colocar el Issues en repositorio de Stryker preguntando por la solución al inconveniente que tenemos en la ejecución. | Fernando Arruza |
+| Colocar el Issue en repositorio de Stryker preguntando por la solución al inconveniente que tenemos en la ejecución. | Fernando Arruza |
 | Implementar herramienta para Random Testing sobre aplicaciones móviles, incorporando la Generación de Datos. | Julián Picón |
 | Integrar las siguientes herramientas en un flujo de proceso: mutation testing, android-builder, BDT y reporte. |  Fernando Arruza |
 | Modificar los Step Definitions de herramienta BDT para que tomen ScreenShot al finalizar cada step. | Fabián Triana |
