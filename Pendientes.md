@@ -6,4 +6,4 @@
 | Modificar los Step Definitions de herramienta BDT para que tomen ScreenShot al finalizar cada step. | Fabián Triana | ----- |
 | Implementar herramienta para Random Testing sobre aplicaciones móviles, incorporando la Generación de Datos. | ----- | ----- |
 | Implementar proceso VRT: comparar los ScreenShot de ejecución X con los ScreenShot de la ejecución Y. Las ejecuciones pueden corresponder a la misma versión de la aplicación pero utilizando mutaciones. | ----- | ----- |
-| Incorporar el campo VERSION en la configuración de la aplicación. | ----- | ----- |
+| Incorporar el campo VERSION en la configuración de la aplicación. | Fernando Arruza | Finalizado |
