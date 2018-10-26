@@ -7,7 +7,8 @@
 | 5 | Mochawesome v3.0.3 | N/A | docker-compose -f docker-compose.web.yml run --rm report_builder | ReportBuilder. Incluye Nginx para la publicación de los reportes generados. |
 | 6 | Resemble.JS v2.10.3 | Visual Regression Testing | docker-compose -f docker-compose.web.yml run --rm resemblejs | Comparación de ScreenShot para determinar porcentaje de similitud. |
 | 7 | Monitoring-Tools | N/A | docker-compose -f docker-compose.monitoring.yml up -d | Prometheus + cAdvisor + Grafana + AlertManager |
-| 8 | MDroid+ v1.0.0 | Mutation Testing | docker-compose -f docker-compose.mobile.yml run --rm mdroidplus | Generación de mutantes para aplicaciones móviles Android. |
+| 8 | MDroidPlus v1.0.0 | Mutation Testing | docker-compose -f docker-compose.mobile.yml run --rm mdroidplus | Generación de mutantes para aplicaciones móviles Android. |
 | 9 | Gradle v4.1 + SDK v26 | N/A | docker-compose -f docker-compose.mobile.yml run --rm android-builder | Compilación y contrucción de instaladores de aplicaciones móviles Android. |
 | 10 | Stryker v0.29.2 | Mutation Testing | docker-compose -f docker-compose.web.yml build && docker-compose -f docker-compose.web.yml run --rm stryker | Generación de mutantes para aplicaciones web implementadas en Angular |
 | 11 | Mobile Environment | N/A | docker-compose -f docker-compose.mobile.yml up -d | Selenium Hub + Appium + Android Emulators. |
+| 12 | MDroidPlus + Android-Builder | Mutation Testing | ./run_mdroidplus.sh | Flujo de Trabajo: MDroidPlus + Android-Builder. |
