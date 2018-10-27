@@ -5,6 +5,7 @@
 | 22/10/2018 y 23/10/2018 | Fernando Arruza | Configuración y pruebas de contenedor Docker Android-Calabash. |
 | 23/10/2018 | Todos | Inicio del Taller 9: Chaos Engineering, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de técnica. |
 | 24/10/2018 | Fernando Arruza | Implementación de script BASH de linux para integración de Android-Builder + Android Calabash. |
+| 24/10/2018 | Todos | Continuación del Taller 9: Chaos Engineering, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de técnica. |
 | 25/10/2018 | Fernando Arruza | Se coloca issue en repositorio de Stryker preguntando por la solución al inconveniente que tenemos en la ejecución de la herramienta en contenedores, [consultar](https://github.com/stryker-mutator/stryker/issues/1202). |
 | 26/10/2018 | Todos | Elaboración de documentación de arquitectura v4.2. |
 | 26/10/2018 | Todos | Elaboración de videos demostrativos de los avances de los microsprint 10 y 11. |
