@@ -4,6 +4,7 @@
 | ---- | ---- | ---- |
 | 22/10/2018 | Fernando Arruza | Configuración y pruebas de contenedor Docker Android-Calabash. |
 | 23/10/2018 | Todos | Inicio del Taller 9: Chaos Engineering, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de técnica. |
+| 23/10/2018 | Julian P. | Avance implementación preprocesador Cucumber y Generación de Datos Aleatorios. |
 | 24/10/2018 | Todos | Continuación del Taller 9: Chaos Engineering, con el objetivo de adquirir habilidades en la configuración y ejecución de este tipo de técnica. |
 | 25/10/2018 | Fernando Arruza | Se coloca issue en repositorio de Stryker preguntando por la solución al inconveniente que tenemos en la ejecución de la herramienta en contenedores, [consultar](https://github.com/stryker-mutator/stryker/issues/1202). |
 | 25/10/2018 | Fabian Triana | Se realiza la investigación para realizar la modificación de los step definition en cucumber y generar screenshots automáticamente |
