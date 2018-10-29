@@ -1,6 +1,6 @@
 ## Información de la iteración
 
-* Rango de fecha: Octubre 29 a Noviembre 2
+* Rango de fecha: Octubre 29 a Noviembre 4
 * Tema: Herramienta de Automatización de Pruebas.
 
 ## Bitácora
