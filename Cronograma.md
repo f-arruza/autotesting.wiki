@@ -13,4 +13,4 @@
 | Sprint 3 |  [Iteración 3 (Diseño de Experimentos)](https://github.com/f-arruza/autotesting/wiki/Iteración-3-(Diseño-de-Experimentos)) | Octubre 8 al 14 |
 | Sprint 4 |  [Iteración 1 (Herramienta de Automatización)](https://github.com/f-arruza/autotesting/wiki/Iteración-1-(Herramienta-Automatización)) | Octubre 15 al 21 |
 | Sprint 4 |  [Iteración 2 (Chaos Engineering)](https://github.com/f-arruza/autotesting/wiki/Iteración-2-(Chaos-Engineering)) | Octubre 22 al 28 |
-| Sprint 4 |  [Iteración 3 (Herramienta de Automatización)](https://github.com/f-arruza/autotesting/wiki/Iteración-3-(Herramienta-Automatización)) | Octubre 29 a Noviembre 2 |
+| Sprint 4 |  [Iteración 3 (Herramienta de Automatización)](https://github.com/f-arruza/autotesting/wiki/Iteración-3-(Herramienta-Automatización)) | Octubre 29 a Noviembre 4 |
