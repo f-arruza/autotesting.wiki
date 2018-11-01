@@ -72,3 +72,6 @@ adb devices
 https://medium.com/@AndreSand/building-android-with-docker-8dbf717f54d4
 
 https://hub.docker.com/r/thyrlian/android-sdk-vnc/
+
+#### How to Dockerise Calabash-Android on Mac OS:
+https://badoo.com/techblog/blog/2016/12/14/how-to-dockerise-calabash-android-on-mac-os/
