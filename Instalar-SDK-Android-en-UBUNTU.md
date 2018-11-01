@@ -45,3 +45,10 @@ $ANDROID_HOME/tools/bin/sdkmanager "build-tools;${ANDROID_BUILD_TOOLS_VERSION}" 
 # Install Build Essentials
 apt-get update && apt-get install build-essential -y && apt-get install file -y && apt-get install apt-utils -y
 ```
+
+## Crear Dispositivo
+```bash
+cd $ANDROID_HOME/tools/bin
+./sdkmanager "system-images;android-25;google_apis;x86"
+./avdmanager create avd -n test -k "system-images;android-25;google_apis;x86"
+```
