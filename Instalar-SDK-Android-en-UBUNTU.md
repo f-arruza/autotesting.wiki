@@ -50,7 +50,7 @@ apt-get update && apt-get install build-essential -y && apt-get install file -y 
 ```bash
 cd $ANDROID_HOME/tools/bin
 ./sdkmanager "system-images;android-25;google_apis;x86"
-echo "no" | ./avdmanager create avd --force -n <emulator_name> test -k "system-images;android-25;google_apis;x86"
+echo "no" | ./avdmanager create avd --force -n <emulator_name> -k "system-images;android-25;google_apis;x86"
 
 cd $ANDROID_HOME/emulator
 export LD_LIBRARY_PATH="$ANDROID_HOME/emulator/lib64/qt/lib"
