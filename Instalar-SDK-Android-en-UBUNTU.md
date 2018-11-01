@@ -50,5 +50,5 @@ apt-get update && apt-get install build-essential -y && apt-get install file -y 
 ```bash
 cd $ANDROID_HOME/tools/bin
 ./sdkmanager "system-images;android-25;google_apis;x86"
-./avdmanager create avd -n test -k "system-images;android-25;google_apis;x86"
+echo "no" | ./avdmanager create avd -n test -k "system-images;android-25;google_apis;x86"
 ```
