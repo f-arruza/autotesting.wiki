@@ -56,3 +56,8 @@ cd $ANDROID_HOME/emulator
 export LD_LIBRARY_PATH="$ANDROID_HOME/emulator/lib64/qt/lib"
 ./emulator64-x86 -avd test -noaudio -no-boot-anim -gpu offscreen
 ```
+
+### Fuentes:
+https://medium.com/@AndreSand/building-android-with-docker-8dbf717f54d4
+
+https://hub.docker.com/r/thyrlian/android-sdk-vnc/
