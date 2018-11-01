@@ -46,9 +46,12 @@ $ANDROID_HOME/tools/bin/sdkmanager "build-tools;${ANDROID_BUILD_TOOLS_VERSION}" 
 apt-get update && apt-get install build-essential -y && apt-get install file -y && apt-get install apt-utils -y
 ```
 
-## Crear Dispositivo
+## Crear e Iniciar un Dispositivo
 ```bash
 cd $ANDROID_HOME/tools/bin
 ./sdkmanager "system-images;android-25;google_apis;x86"
-echo "no" | ./avdmanager create avd -n test -k "system-images;android-25;google_apis;x86"
+echo "no" | ./avdmanager create avd --force -n test -k "system-images;android-25;google_apis;x86"
+cd $ANDROID_HOME/emulator
+export LD_LIBRARY_PATH="$ANDROID_HOME/emulator/lib64/qt/lib"
+./emulator64-x86 -avd test -noaudio -no-boot-anim -gpu offscreen
 ```
