@@ -47,16 +47,25 @@ apt-get update && apt-get install build-essential -y && apt-get install file -y 
 ```
 
 ## Crear e Iniciar un Dispositivo
-```bash
-cd $ANDROID_HOME/tools/bin
-./sdkmanager "system-images;android-25;google_apis;x86"
-echo "no" | ./avdmanager create avd --force -n <emulator_name> -k "system-images;android-25;google_apis;x86"
+ARM emulator is host machine independent, can run anywhere - Linux, macOS, VM and etc. While the performance is a bit poor. On the contrary, x86 emulator requires KVM, which means only runnable on Linux.
 
+```bash
+# Check available emulator system images from remote SDK repository
+cd $ANDROID_HOME/tools/bin
+./sdkmanager --list —verbose
+# Download emulator system images from remote SDK repository
+./sdkmanager "system-images;android-25;google_apis;x86"
+# Create a new Android Virtual Device
+echo "no" | ./avdmanager create avd --force -n <emulator_name> -k "system-images;android-25;google_apis;x86"
+# List existing Android Virtual Devices
+./avdmanager list avd
+
+# Launch emulator
 cd $ANDROID_HOME/emulator
 export LD_LIBRARY_PATH="$ANDROID_HOME/emulator/lib64/qt/lib"
-./emulator64-x86 -avd <emulator_name> -noaudio -no-boot-anim -gpu offscreen -verbose
-or
-./emulator64-x86 -avd <emulator_name> -noaudio -no-boot-anim -no-window -verbose
+./emulator64-x86 -avd <emulator_name> -noaudio -no-boot-anim -no-window -accel on -verbose
+# Check the virtual device status
+adb devices
 ```
 
 ### Fuentes:
