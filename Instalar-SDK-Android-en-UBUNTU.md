@@ -54,7 +54,9 @@ echo "no" | ./avdmanager create avd --force -n test -k "system-images;android-25
 
 cd $ANDROID_HOME/emulator
 export LD_LIBRARY_PATH="$ANDROID_HOME/emulator/lib64/qt/lib"
-./emulator64-x86 -avd test -noaudio -no-boot-anim -gpu offscreen
+./emulator64-x86 -avd test -noaudio -no-boot-anim -gpu offscreen -verbose
+or
+./emulator64-x86 -avd test -noaudio -no-boot-anim -no-window -verbose
 ```
 
 ### Fuentes:
