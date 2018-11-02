@@ -1,6 +1,6 @@
 | Nro. | Herramienta | Tipo de Prueba | Comando de Ejecución | Descripción |
 | ----- | ----- | ----- | ----- | ----- |
-| 1 | Cypress 3.1.0 | Headless Testing |docker-compose -f docker-compose.web.yml run --rm cypress-[chrome/electron]  | Google Chrome v68 y Electron v57 |
+| 1 | Cypress 3.1.0 | Headless Testing | docker-compose -f docker-compose.web.yml run --rm cypress-[chrome/electron]  | Google Chrome v68 y Electron v57 |
 | 2 | WebdriverIO 4.13.2 | Headless Testing | docker-compose -f docker-compose.web.yml run --rm webdriverio wdio | Selenium Grid Hub v3.14.0, Google Chrome v69 y Mozilla Firefox v61 |
 | 3 | WebdriverIO 4.13.2 + Gremlins.js | Random Testing | docker-compose -f docker-compose.web.yml run --rm webdriverio-gremlins wdio | Selenium Grid Hub v3.14.0 y Google Chrome v69 |
 | 4 | WebdriverIO 4.13.2 + Cucumber v1.0.2 | Behavior-Driven Testing | docker-compose -f docker-compose.web.yml run --rm webdriverio-cucumber wdio | Selenium Grid Hub v3.14.0 y Google Chrome v69 |
