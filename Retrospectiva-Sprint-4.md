@@ -11,9 +11,9 @@
 * Registrar las actividades realizadas en la Bitácora de la Wiki.
 * Realizar lluvia de ideas en las reuniones virtuales y a través del grupo de WhatsApp.
 * Cumplir con las tareas en las fechas acordadas.
+* Mantener actualizada la Wiki.
 
 ### Continuar haciendo:
-* Mantener actualizada la Wiki.
 * Mantener la estandarización de los contenidos de la Wiki.
 * Reporte de Sprint con una unos criterios de estructura y formato definido, e incluyendo toda la información generada desde el inicio del proyecto.
 
