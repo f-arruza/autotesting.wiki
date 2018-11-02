@@ -7,4 +7,4 @@
 | Implementar proceso VRT: comparar los ScreenShot de ejecución X con los ScreenShot de la ejecución Y. Las ejecuciones pueden corresponder a la misma versión de la aplicación pero utilizando mutaciones. | Fabián Triana | ----- |
 | Incorporar el campo VERSION en la configuración de la aplicación. | Fernando Arruza | 100% |
 | Implementar herramienta para Random Testing sobre aplicaciones móviles, incorporando la Generación de Datos. | ---- | ---- |
-| Implementar herramienta para recolección de evidencias de la ejecución de pruebas y generación de reporte integrando los diferentes tipos de pruebas. | ----- | ----- |
+| Incorporar herramienta para recolección de evidencias de la ejecución de pruebas y generación de reporte integrando los diferentes tipos de pruebas. | ----- | ----- |
