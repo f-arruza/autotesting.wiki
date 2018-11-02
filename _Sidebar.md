@@ -65,5 +65,6 @@
           * [Arquitectura herramienta v4.2](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v4.2)
       * [Iteración 3 (Herramienta Automatización)](https://github.com/f-arruza/autotesting/wiki/Iteración-3-(Herramienta-Automatización))
           * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-4.3)
+          * [Instalación de SDK Android en UBUNTU](https://github.com/f-arruza/autotesting/wiki/Instructivo-para-la-instalación-de-SDK-Android-en-UBUNTU)
           * [Arquitectura herramienta v4.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v4.3)
       * [Retrospectiva](https://github.com/f-arruza/autotesting/wiki/Retrospectiva-Sprint-4)
