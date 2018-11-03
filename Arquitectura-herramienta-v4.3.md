@@ -26,3 +26,7 @@ Cabe mencionar que para esta iteración se sigue conservando la definición de a
 Se trabajó en la definición de nuevos contenedores Docker de herramientas que forman parte de la arquitectura de la solución:
 * XYZ 1.
 * XYZ 2.
+
+### Pre procesador Features Cucumber + Faker.js
+
+![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Cucumber+Faker.js%20.png?raw=true)
