@@ -8,3 +8,7 @@
 | Incorporar el campo VERSION en la configuración de la aplicación. | Fernando Arruza | 100% |
 | Implementar herramienta para Random Testing sobre aplicaciones móviles, incorporando la Generación de Datos. | ---- | ---- |
 | Incorporar herramienta para recolección de evidencias de la ejecución de pruebas y generación de reporte integrando los diferentes tipos de pruebas. | ----- | ----- |
+| Integrar implementación de generación de ScreenShot en contenedor de Cucumber. | ----- | ----- |
+| Integrar pre-procesador de set de pruebas en contenedor de Cucumber. | ----- | ----- |
+| Integrar la propuesta de VRT en la herramienta de automatización **Autotesting**, incluyendo la selección de dos (2) momentos o versiones y generar reporte con descripción del contexto. | ----- | ----- |
+| Actividad de Chaos Engineering incluyendo monitoreo del servicio y ejecución de pruebas, o sea, el sistema debe estar en funcionamiento. | ----- | ----- |
