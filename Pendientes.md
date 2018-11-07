@@ -6,7 +6,7 @@
 | Modificar los Step Definitions de herramienta BDT para que tomen ScreenShot al finalizar cada step. | Fabián Triana | 100% |
 | Implementar proceso VRT: comparar los ScreenShot de ejecución X con los ScreenShot de la ejecución Y. Las ejecuciones pueden corresponder a la misma versión de la aplicación pero utilizando mutaciones. | Fabián Triana | 100% |
 | Incorporar el campo VERSION en la configuración de la aplicación. | Fernando Arruza | 100% |
-| Incorporar herramienta para recolección de evidencias de la ejecución de pruebas y generación de reporte integrando los diferentes tipos de pruebas. | ----- | ----- |
+| Incorporar herramienta para recolección de evidencias de la ejecución de pruebas y generación de reporte integrando los diferentes tipos de pruebas. | Julián Picón | ----- |
 | Integrar implementación de generación de ScreenShot en contenedor Docker de Cucumber. | Fernando Arruza | ----- |
 | Integrar pre-procesador de set de pruebas en contenedor Docker de Cucumber. | Fernando Arruza | ----- |
 | Integrar la propuesta de VRT en la herramienta de automatización **Autotesting**, incluyendo la selección de dos (2) momentos o versiones y generar reporte con descripción del contexto. | Fabián Triana | ----- |
