@@ -8,7 +8,7 @@
 | Incorporar el campo VERSION en la configuración de la aplicación. | Fernando Arruza | 100% |
 | Incorporar herramienta para recolección de evidencias de la ejecución de pruebas y generación de reporte integrando los diferentes tipos de pruebas. | Julián Picón | ----- |
 | Integrar implementación de generación de ScreenShot en contenedor Docker de Cucumber. | Fernando Arruza | ----- |
-| Integrar pre-procesador de set de pruebas en contenedor Docker de Cucumber. | Fernando Arruza | ----- |
+| Integrar pre-procesador de set de pruebas en contenedor Docker de Cucumber. | Fernando Arruza | 100% |
 | Integrar la propuesta de VRT en la herramienta de automatización **Autotesting**, incluyendo la selección de dos (2) momentos o versiones y generar reporte con descripción del contexto. | Fabián Triana | ----- |
 | Actividad de Chaos Engineering incluyendo monitoreo del servicio y ejecución de pruebas, o sea, el sistema debe estar en funcionamiento. | ----- | ----- |
 | Construcción de Set de pruebas sobre las 3 AUT seleccionadas, ejecución de pruebas y generación de informe de resultados. | ----- | ----- |
