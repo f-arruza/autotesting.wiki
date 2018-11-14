@@ -6,3 +6,4 @@
 | 10/11/2018 | Fernando Arruza | Se realiza la implementación de generación de ScreenShot en contenedor Docker de Cucumber. Los ScreenShots se colocan en volumen compartido y se hace referencia a la versión de la AUT en la estructura de carpetas. |
 | 13/11/2018 | Todos | Reunión de seguimiento. |
 | 13/11/2018 | Fernando Arruza | Se realiza configuración de contenedor Docker con PHP v7.2.12 y Apache v2.4.25 sobre Debian Linux. |
+| 14/11/2018 | Fernando Arruza | Publicación de VRT Application en contenedor Docker PHP + Apache. |
