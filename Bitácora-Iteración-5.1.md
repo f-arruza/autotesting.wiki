@@ -4,3 +4,5 @@
 | 06/11/2018 | Todos | Distribución de actividades pendientes del proyecto en general. La relación de pendientes se puede consultar en https://github.com/f-arruza/autotesting/wiki/Pendientes. |
 | 07/11/2018 al 09/11/2018 | Fernando Arruza | Se realiza integración de pre-procesador de set de pruebas en contenedor Docker de Cucumber. Se redefine la sentencias de inicio del contenedor e cucumber. |
 | 10/11/2018 | Fernando Arruza | Se realiza la implementación de generación de ScreenShot en contenedor Docker de Cucumber. Los ScreenShots se colocan en volumen compartido y se hace referencia a la versión de la AUT en la estructura de carpetas. |
+| 13/11/2018 | Todos | Reunión de seguimiento. |
+| 13/11/2018 | Fernando Arruza | Se realiza configuración de contenedor Docker con PHP v7.2.12 y Apache v2.4.25 sobre Debian Linux. |
