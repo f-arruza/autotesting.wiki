@@ -7,3 +7,4 @@
 | 13/11/2018 | Todos | Reunión de seguimiento. |
 | 13/11/2018 | Fernando Arruza | Se realiza configuración de contenedor Docker con PHP v7.2.12 y Apache v2.4.25 sobre Debian Linux. |
 | 14/11/2018 | Fernando Arruza | Publicación de VRT Application en contenedor Docker PHP + Apache e inclusión del contenedor en el proceso generación del descriptor de despliegue según la estrategia de pruebas definida. |
+| 14/11/2018 | Fernando Arruza | Implementación de servicio REST para la consulta de información de **"Estrategia de Pruebas"** definida, URL: http://172.24.41.225/api/v1/projects/1/ (para el proyecto con ID = 1). |
