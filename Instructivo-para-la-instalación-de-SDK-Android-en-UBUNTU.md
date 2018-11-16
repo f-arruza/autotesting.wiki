@@ -70,6 +70,13 @@ export LD_LIBRARY_PATH="$ANDROID_HOME/emulator/lib64/qt/lib"
 adb devices
 ```
 
+```bash
+# List Emulators :: Mac
+emulator -list-avds. 
+# Nexus_5_API_26_Oreo
+/Users/farruza/Library/Android/sdk/tools/emulator -avd Nexus_5_API_26_Oreo -netdelay none -netspeed full
+```
+
 ### Fuentes consultadas:
 https://medium.com/@AndreSand/building-android-with-docker-8dbf717f54d4
 
