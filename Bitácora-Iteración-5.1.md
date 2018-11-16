@@ -8,3 +8,4 @@
 | 13/11/2018 | Fernando Arruza | Se realiza configuración de contenedor Docker con PHP v7.2.12 y Apache v2.4.25 sobre Debian Linux. |
 | 14/11/2018 | Fernando Arruza | Publicación de VRT Application en contenedor Docker PHP + Apache e inclusión del contenedor en el proceso generación del descriptor de despliegue según la estrategia de pruebas definida. |
 | 15/11/2018 | Fernando Arruza | Construcción de BASH de integración de contenedor de Docker **Android_Builder** con **Android-Calabash** instalado localmente.|
+| 16/11/2018 | Fernando Arruza | Pruebas de integración de componentes del flujo: generación de mutantes -> generación de APKs -> firmado de APK -> ejecución de pruebas con calabash -> generación de reportes HTML.|
