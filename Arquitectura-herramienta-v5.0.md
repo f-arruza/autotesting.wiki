@@ -47,7 +47,9 @@
 
 14. **Aplicación Web para VRT**: aplicación que toma Screenshots tomados en dos momentos los compara utilizando Resemble.JS y muestra los resultados.
 
-##Entorno de Pruebas para Aplicaciones Móviles
+15. **Aplicación Web para la construcción de Informe de Resultados:** aplicación que toma todas las evidencias generadas durante la ejecución de pruebas automatizadas y construye un informe Web de resultados.
+
+## Entorno de Pruebas para Aplicaciones Móviles
 1. **Calabash:** herramienta para realizar **Behavior Driven Testing (BDT)** sobre aplicaciones Móviles implementadas con Android.
 
 ## Herramientas Complementarias
