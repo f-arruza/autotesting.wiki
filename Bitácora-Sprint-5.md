@@ -9,3 +9,4 @@
 | 14/11/2018 | Fernando Arruza | Publicación de VRT Application en contenedor Docker PHP + Apache e inclusión del contenedor en el proceso generación del descriptor de despliegue según la estrategia de pruebas definida. |
 | 15/11/2018 | Fernando Arruza | Construcción de BASH de integración de contenedor de Docker **Android_Builder** con **Android-Calabash** instalado localmente.|
 | 16/11/2018 | Fernando Arruza | Pruebas de integración de componentes del flujo: generación de mutantes -> generación de APKs -> firmado de APK -> ejecución de pruebas con calabash -> generación de reportes HTML.|
+| 18/11/2018 | Fernando Arruza | Documentación de arquitectura del Sprint 5 (Consolidación de la Herramienta). |
