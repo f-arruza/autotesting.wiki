@@ -1,9 +1,11 @@
 # Versión 5.0 (Final)
-| Componente | Vista de Despliegue |
+### La arquitectura 5 ámbitos (Entorno / Herramienta) que incluye 30 componentes.
+
+| Ámbito | Vista de Despliegue |
 | ---- | ---- |
-| Herramienta de Configuración de Entornos de Pruebas. **(5 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTestingTool.png?raw=true) |
-| Entorno de Pruebas para Aplicaciones Web. **(15 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_5.0.png?raw=true) |
-| Entorno de Pruebas para Aplicaciones Móviles. **(1 componente)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png?raw=true) |
+| Herramienta DE Configuración de Entornos de Pruebas. **(5 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTestingTool.png?raw=true) |
+| Entorno de Pruebas sobre Aplicaciones Web. **(15 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_5.0.png?raw=true) |
+| Entorno de Pruebas sobre Aplicaciones Móviles. **(3 componente)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png?raw=true) |
 | Herramientas Complementarias. **(3 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTools_Movil_v3.png?raw=true) |
 | Herramienta de Monitoreo de Contenedores. **(4 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/monitoring.png?raw=true) |
 
@@ -51,6 +53,10 @@
 
 ## Entorno de Pruebas para Aplicaciones Móviles
 1. **Calabash:** herramienta para realizar **Behavior Driven Testing (BDT)** sobre aplicaciones Móviles implementadas con Android.
+
+2. **Appium:** framework de automatización de prueba de código abierto para uso con aplicaciones web nativas, híbridas y móviles. Controla las aplicaciones de iOS, Android y Windows mediante el protocolo WebDriver.
+
+3. **Emulador Android:** entorno virtual de un dispositivo móvil **determinado** con sistema operativo Android instalado.
 
 ## Herramientas Complementarias
 1. **MDroid+:** herramienta para realizar Mutation Testing a través de modificaciones que generan el código fuente de aplicaciones Móviles implementadas con Android, que se espera que sean controladas durante la ejecución de pruebas unitarias.
