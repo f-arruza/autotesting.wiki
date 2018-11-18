@@ -1,11 +1,11 @@
 ## Información de la iteración
 
-* Rango de fecha: Noviembre 5 al 11
+* Rango de fecha: Noviembre 5 al 23
 * Tema: Consolidación de Herramienta de Automatización de Pruebas.
 
 ## Bitácora
 
-[Ver registro de actividades](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora-Iteraci%C3%B3n-5.1)
+[Ver registro de actividades](https://github.com/f-arruza/autotesting/wiki/Bit%C3%A1cora-Sprint-5)
  
 ## Objetivos
 
