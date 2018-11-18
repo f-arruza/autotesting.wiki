@@ -70,6 +70,6 @@
           * [Arquitectura herramienta v4.3](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v4.3)
       * [Retrospectiva](https://github.com/f-arruza/autotesting/wiki/Retrospectiva-Sprint-4)
   * **Sprint 5**
-      * [Consolidar Herramienta)](https://github.com/f-arruza/autotesting/wiki/Consolidación-Herramienta)
-          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Iteración-5.1)
+      * [Consolidar Herramienta)](https://github.com/f-arruza/autotesting/wiki/Consolidación-de-Herramienta)
+          * [Bitácora](https://github.com/f-arruza/autotesting/wiki/Bitácora-Sprint-5)
           * [Arquitectura Final v5.0](https://github.com/f-arruza/autotesting/wiki/Arquitectura-herramienta-v4.3)
