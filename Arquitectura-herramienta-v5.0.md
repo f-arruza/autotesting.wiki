@@ -47,14 +47,15 @@
 
 14. **Aplicación Web para VRT**: aplicación que toma Screenshots tomados en dos momentos los compara utilizando Resemble.JS y muestra los resultados.
 
+##Entorno de Pruebas para Aplicaciones Móviles
+1. **Calabash:** herramienta para realizar **Behavior Driven Testing (BDT)** sobre aplicaciones Móviles implementadas con Android.
+
 ## Herramientas Complementarias
 1. **MDroid+:** herramienta para realizar Mutation Testing a través de modificaciones que generan el código fuente de aplicaciones Móviles implementadas con Android, que se espera que sean controladas durante la ejecución de pruebas unitarias.
 
 2. **Gradle + SDK 26 (Android 8.0):** herramienta que recibe el código fuente de una aplicación implementada con Android, lo compila y genera el instalador APK.
 
-3. **Calabash:** herramienta para realizar **Behavior Driven Testing (BDT)** sobre aplicaciones Móviles implementadas con Android, incluye SDK de Android 26 (8.0).
-
-4. **Batch:** permite la ejecución integradas de TRES (3) herramientas permitiendo realizar un flujo de trabajo que inicia con la generación de **Mutantes** de aplicaciones móviles implementadas con Android utilizando **MDroid+**, continúa con la generación del APK (compilado) de cada uno de los códigos de los mutantes utilizando la herramienta **Android-Builder** y finaliza con el firmado de cada APK y la ejecución de pruebas de tipo BDT utilizando **Android-Calabash**.
+3. **Batch:** permite la ejecución integradas de TRES (3) herramientas permitiendo realizar un flujo de trabajo que inicia con la generación de **Mutantes** de aplicaciones móviles implementadas con Android utilizando **MDroid+**, continúa con la generación del APK (compilado) de cada uno de los códigos de los mutantes utilizando la herramienta **Android-Builder** y finaliza con el firmado de cada APK y la ejecución de pruebas de tipo BDT utilizando **Android-Calabash**.
 
 ## Herramienta de Monitoreo de Contenedores
 1. **Prometheus:** herramienta que garantiza la consolidación y almacenamiento de métricas de estado de recursos hardware y software. Expone la información a través de un API REST.
