@@ -1,11 +1,11 @@
 # Versión 5.0 (Final)
 | Componente | Vista de Despliegue |
 | ---- | ---- |
-| Herramienta de Configuración de Entornos de Pruebas | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTestingTool.png?raw=true) |
-| Entorno de Pruebas para Aplicaciones Web | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_5.0.png?raw=true) |
-| Entorno de Pruebas para Aplicaciones Móviles | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png?raw=true) |
-| Herramientas Complementarias | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTools_Movil_v3.png?raw=true) |
-| Herramienta de Monitoreo de Contenedores | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/monitoring.png?raw=true) |
+| Herramienta de Configuración de Entornos de Pruebas. **(5 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTestingTool.png?raw=true) |
+| Entorno de Pruebas para Aplicaciones Web. **(15 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/containers_5.0.png?raw=true) |
+| Entorno de Pruebas para Aplicaciones Móviles. **(1 componente)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/Diagrama_Despliegue_Test_Movil.png?raw=true) |
+| Herramientas Complementarias. **(3 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/DespliegueTools_Movil_v3.png?raw=true) |
+| Herramienta de Monitoreo de Contenedores. **(4 componentes)** | ![](https://github.com/f-arruza/autotesting/blob/master/images/auto_testing_tool/monitoring.png?raw=true) |
 
 ## Herramienta de Configuración de Entornos de Pruebas
 1. **Nginx**: servidor Web que actua como proxy reverso de peticiones hacia la aplicación Web/API y balanceador de carga en caso de que se requiera colocar más de una instancia de la aplicación Web/API.
