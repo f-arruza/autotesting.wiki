@@ -9,7 +9,7 @@
  
 ## Objetivos
 
-1. Consolidar Herramienta de automatización de pruebas
-2. Interactuar constantemente con Tutor/Profesor
+1. Consolidar Herramienta de automatización de pruebas.
+2. Interactuar constantemente con Tutor/Profesor.
 3. Usar herramienta con aplicaciones seleccionadas.
 4. Generar reporte de pruebas para las apps seleccionadas.
