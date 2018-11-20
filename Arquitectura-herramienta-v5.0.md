@@ -25,7 +25,7 @@
 
 2. **WebdriveoIO:** herramienta para la realización de E2E Testing sobre aplicaciones Web.
 
-3. **Selenium Hub:** herramienta que permite armar una red y ejecutar pruebas automatizadas en diferentes navegadores en paralelo.
+3. **Selenium Grid Hub:** herramienta que permite armar una red y ejecutar pruebas automatizadas en diferentes navegadores en paralelo.
 
 4. **Google Chrome:** navegador web.
 
