@@ -11,4 +11,4 @@
 | 9 | Gradle v4.1 + SDK v26 | N/A | docker-compose -f docker-compose.mobile.yml run --rm android-builder | Compilación y contrucción de instaladores de aplicaciones móviles Android. |
 | 10 | Stryker v0.29.2 | Mutation Testing | docker-compose -f docker-compose.web.yml build && docker-compose -f docker-compose.web.yml run --rm stryker | Generación de mutantes para aplicaciones web implementadas en Angular |
 | 11 | Mobile Environment | N/A | docker-compose -f docker-compose.mobile.yml up -d | Selenium Hub + Appium + Android Emulators. |
-| 12 | MDroidPlus + Android-Builder | Mutation Testing | ./run_mdroidplus.sh | Flujo de Trabajo: MDroidPlus + Android-Builder. |
+| 12 | MDroidPlus + Android-Builder + Calabash-Android | Mutation Testing | ./run_mdroidplus.sh | Flujo de Trabajo: MDroidPlus + Android-Builder + Calabash-Android. |
