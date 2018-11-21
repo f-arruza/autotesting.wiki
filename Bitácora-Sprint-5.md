@@ -8,6 +8,7 @@
 | 13/11/2018 | Fernando Arruza | Se realiza configuración de contenedor Docker con PHP v7.2.12 y Apache v2.4.25 sobre Debian Linux. |
 | 14/11/2018 | Fernando Arruza | Publicación de VRT Application en contenedor Docker PHP + Apache e inclusión del contenedor en el proceso generación del descriptor de despliegue según la estrategia de pruebas definida. |
 | 15/11/2018 | Fernando Arruza | Construcción de BASH de integración de contenedor de Docker **Android_Builder** con **Android-Calabash** instalado localmente.|
+| 15/11/2018 | Fabian Triana | Instalación de la aplicación web Limesurvey sobre maquina proveída por la universidad para realizar los set de pruebas sobre ella | 
 | 16/11/2018 | Fernando Arruza | Pruebas de integración de componentes del flujo: generación de mutantes -> generación de APKs -> firmado de APK -> ejecución de pruebas con calabash -> generación de reportes HTML.|
 | 18/11/2018 | Fernando Arruza | Documentación de arquitectura del Sprint 5 (Consolidación de la Herramienta). |
 | 18/11/2018 | Fernando Arruza | Construcción de pruebas BDT para la aplicación móvil Omni-Notes. Documentación de calabash: https://www.rubydoc.info/gems/calabash-android/0.5.6 |
