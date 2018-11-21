@@ -10,5 +10,6 @@
 | 15/11/2018 | Fernando Arruza | Construcción de BASH de integración de contenedor de Docker **Android_Builder** con **Android-Calabash** instalado localmente.|
 | 15/11/2018 | Fabian Triana | Instalación de la aplicación web Limesurvey sobre maquina proveída por la universidad para realizar los set de pruebas sobre ella | 
 | 16/11/2018 | Fernando Arruza | Pruebas de integración de componentes del flujo: generación de mutantes -> generación de APKs -> firmado de APK -> ejecución de pruebas con calabash -> generación de reportes HTML.|
+| 16/11/2018 | Fabian Triana | Construcción del set de pruebas BDT para la aplicación web LimeSurvey. |
 | 18/11/2018 | Fernando Arruza | Documentación de arquitectura del Sprint 5 (Consolidación de la Herramienta). |
 | 18/11/2018 | Fernando Arruza | Construcción de pruebas BDT para la aplicación móvil Omni-Notes. Documentación de calabash: https://www.rubydoc.info/gems/calabash-android/0.5.6 |
