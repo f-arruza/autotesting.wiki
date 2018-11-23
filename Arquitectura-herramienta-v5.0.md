@@ -74,7 +74,7 @@
 
 4. **Grafana:** herramienta para la visualización en tiempo real de métricas de estado de recursos hardware y software. Permite la construcción de Dashboard para el monitoreo de métricas.
 
-## Herramienta consolidado de reportes
+## Herramienta para la consolidación de reportes
 
 Herramienta generada con el fin de consolidar los reportes e imágenes generados en el proceso de pruebas realizado. La herramienta consume un servicio rest generado con toda la configuración de las pruebas, aplicaciones, tipos de pruebas, reportes, tal como se evidencia a continuación:
 
