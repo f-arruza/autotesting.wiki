@@ -11,12 +11,12 @@ Hemos creado una nueva empresa de desarrollo y contamos con la fortuna de hacer 
 [Ver cronograma](https://github.com/f-arruza/autotesting/wiki/Cronograma).
 
 # Aplicación Web AutoTesting v1.0
-[Ir a la aplicación](http://172.24.41.225). (desplegada en isCloud Uniandes).
+[Ir a la aplicación](http://autotesting.ac-visiontech.com:8080/). (AWS).
 
-[Ir a documentación del API](http://172.24.41.225/docs/). (desplegada en isCloud Uniandes).
+[Ir a documentación del API](http://autotesting.ac-visiontech.com:8080/docs/). (AWS).
 
 # Herramienta de Monitoreo
-[Grafana :: AutoTesting v1.0](http://172.24.41.225:8088/). (desplegada en isCloud Uniandes).
+[Grafana :: AutoTesting v1.0](http://autotesting.ac-visiontech.com:8088/). (AWS).
 
 [Grafana :: Entorno de Ejecución de Pruebas](http://172.24.42.125:8088/). (desplegada en isCloud Uniandes).
 
