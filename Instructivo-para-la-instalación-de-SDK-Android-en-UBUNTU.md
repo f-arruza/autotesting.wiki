@@ -75,6 +75,9 @@ adb devices
 emulator -list-avds. 
 # Nexus_5_API_26_Oreo
 /Users/farruza/Library/Android/sdk/tools/emulator -avd Nexus_5_API_26_Oreo -netdelay none -netspeed full
+
+# Herramienta para capturar estructura de interfaces
+/Users/farruza/Library/Android/sdk/tools/bin/uiautomatorviewer
 ```
 
 ### Fuentes consultadas:
