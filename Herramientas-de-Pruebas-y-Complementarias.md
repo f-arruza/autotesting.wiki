@@ -1,5 +1,5 @@
 | Nro. | Herramienta | Tipo de Prueba | Comando de Ejecución | Descripción |
-| ----- | ----- | ----- | ----- | —— |
+| ----- | ----- | ----- | ----- | ----- |
 | 1 | Monitoring-Tools | N/A | docker-compose -f docker-compose.base.yml up -d | Prometheus + cAdvisor + Grafana + AlertManager |
 | 2 | Mochawesome v3.0.3 | N/A | docker-compose -f docker-compose.base.yml run --rm report_builder | ReportBuilder. Incluye Nginx para la publicación de los reportes generados. |
 | 3 | Cypress 3.1.0 | Headless Testing | docker-compose run --rm cypress-[chrome/electron]  | Google Chrome v68 y Electron v57 |
