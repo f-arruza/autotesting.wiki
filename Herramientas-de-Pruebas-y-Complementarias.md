@@ -1,3 +1,7 @@
+### Comandos útiles:
+* `docker system prune —all`
+
+### Herramientas:
 | Nro. | Herramienta | Tipo de Prueba | Comando de Ejecución | Descripción |
 | ----- | ----- | ----- | ----- | ----- |
 | 1 | Monitoring-Tools + Nginx + ReportBuilder + ReportsApplication | N/A | docker-compose -f docker-compose.base.yml up -d | Prometheus + cAdvisor + Grafana + AlertManager + Nginx + Mochawesome + Django |
