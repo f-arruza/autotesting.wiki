@@ -1,5 +1,8 @@
 ### Comandos útiles:
-* `docker system prune —all`
+* `docker system prune -a`
+* `docker volume ls`
+* `docker volume prune`
+* `docker network ls`
 
 ### Herramientas:
 | Nro. | Herramienta | Tipo de Prueba | Comando de Ejecución | Descripción |
