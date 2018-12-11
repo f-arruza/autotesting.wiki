@@ -9,7 +9,7 @@
 | 7 | Resemble.JS v2.10.3 | Visual Regression Testing | docker-compose run --rm resemblejs | Comparación de ScreenShot para determinar porcentaje de similitud. |
 | 8 | Stryker v0.29.2 | Mutation Testing | docker-compose run --rm stryker | Generación de mutantes para aplicaciones web implementadas en Angular |
 | 9 | VRT Webapp | Visual Regression Testing | docker-compose run --rm -d -p 8083:80 vrtapp | ResembleJS. |
-| 10 | MDroidPlus v1.0.0 | Mutation Testing | export MAIN_CLASS="it.feio.android.omninotes" & docker-compose -f docker-compose.mobile.yml run --rm mdroidplus | Generación de mutantes para aplicaciones móviles Android. |
-| 11 | Gradle v4.1 + SDK v26 | N/A | docker-compose -f docker-compose.mobile.yml run --rm android-builder | Compilación y contrucción de instaladores de aplicaciones móviles Android. |
+| 10 | MDroidPlus v1.0.0 | Mutation Testing | export MAIN_CLASS="it.feio.android.omninotes" & docker-compose run --rm mdroidplus | Generación de mutantes para aplicaciones móviles Android. |
+| 11 | Gradle v4.1 + SDK v26 | N/A | docker-compose run --rm android-builder | Compilación y contrucción de instaladores de aplicaciones móviles Android. |
 | 12 | Mobile Environment | N/A | docker-compose -f docker-compose.mobile.yml up -d | Selenium Hub + Appium + Android Emulators. |
 | 13 | MDroidPlus + Android-Builder + Calabash-Android | Mutation Testing | ./run_mdroidplus.sh | Flujo de Trabajo: MDroidPlus + Android-Builder + Calabash-Android. |
